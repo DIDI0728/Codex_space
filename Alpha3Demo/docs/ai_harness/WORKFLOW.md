@@ -52,8 +52,12 @@ scene spec 示例：
 
 ## Alpha 3 dev · 本地受控编辑与连续帧
 
-仅在无并行操作的可信隔离工程，复制 tools/ai_godot 和 addons/ai_live，按授权启用此本地插件。make_demo.py 只复制 CLI，插件需单独接入。先导入，再运行 python tools/ai_godot/live.py res://game/main.tscn --isolated。按需附加 --apply qa/hud_patch.json，字段 scene、instance 为工程内已有 .tscn，parent、label 为相对节点路径，name 为新实例名，text 为新文字。只对未应用的场景使用一次。入口启动专用编辑器，在 .ai_godot/runs/live_* 内按序通讯。只读会验证写入被拒绝。无外部服务，普通打开无会话不轮询。仅处理受信任的工程、脚本和文件系统，同一用户的恶意进程不在隔离模型内。读取结果可能含界面文案，仅本地保留。超时或中断后先确认进程、脏场景与文件哈希，勿盲目重试或强关。保存失败保留编辑器及快照供复核。禁止将插件用于用户正在编辑的工程。
 
 play-test 可加 --graphical --resolution 960x540 和步骤 {"type":"trace","node":"Fox/Sprite","name":"stride","frames":32}。只接受 AnimatedSprite2D，每段 1–60 帧，每场最多 120 个 trace 帧。记录位置、动画、帧号、暂停状态及视口截图。捕获会推进时间，优先用 --fixed-fps 做可复现的序列检查。仍需业务断言、检查原图及真实时间用例。截图写盘有开销，不作为性能基准。
 
 保存前后对照场景及其共享外部资源清单，包括 .tres、.import、脚本与项目设置。4.8 编辑器保存场景可能补写外部资源 UID，即使场景内未直接修改该动画。记录首个差异、核对导入 UID 和完整资源内容，不得批量忽略 UID 变化。before.tscn 仅能恢复目标场景，需保留完整干净副本。
+
+## A3-SAFE-02 当前写入流程
+
+先阅读 [隔离预演 ADR](../../../Harness/docs/A3_SAFE_02.md)。使用 safe_edit.py plan 加 preview，指定新输出目录和获准的计划摘要。旧 live.py 只读，--apply 已停用。编辑器及图形回放由私有 Windows 桌面承载。若失败不得回退到前台反复打开窗口。测试数据仍需明确确认，Windows 入口先用真实引擎验证每次专用 user://。对照 source_manifest、work_manifest、after_save、work_final、diff、source_final、outcome 和目标文件全部字节变化。源变动、未知写入或未确认退出均阻止采用。机器断言、取图和目测独立记录。
+

@@ -99,6 +99,9 @@ def session(root, binary, scene, plan=None):
     return info
 
 def main():
+    if os.name == 'nt':
+        import background
+        background.isolate()
     p=argparse.ArgumentParser()
     p.add_argument('scene')
     p.add_argument('--apply',help='reviewed patch JSON for disposable project only')
@@ -110,19 +113,8 @@ def main():
     scene_file(root,args.scene)
     require('res://addons/ai_live/plugin.cfg' in (root/'project.godot').read_text('utf8')
             and (root/'addons/ai_live/live.gd').is_file(),'enable the reviewed ai_live plugin in the isolated project first')
-    plan=None
-    if args.apply:
-        plan=validate(root,h.read_json(h.within(root,args.apply)))
-        require(plan['scene']==args.scene,'different scene')
-    info=session(root,binary,args.scene,plan)
-    if plan:
-        reopened=session(root,binary,args.scene)
-        key=plan['parent']+'/'+plan['name']
-        for snapshot in (info,reopened):
-            child=snapshot['nodes'][key]
-            require(child['owner']=='.' and child['source']==plan['instance'],'instance binding')
-            require(snapshot['nodes'][plan['label']]['text']==plan['text'],'label')
-        require(info['hash']==reopened['hash'] and info['pid']!=reopened['pid'],'reopen')
+    require(not args.apply, 'Legacy write disabled. Use safe_edit.py plan and preview.')
+    info=session(root,binary,args.scene)
     print('PASS',info['project'],info['version'],len(info['nodes']),'nodes')
 
 if __name__=='__main__':

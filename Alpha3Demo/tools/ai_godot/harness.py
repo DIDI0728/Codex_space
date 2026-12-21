@@ -81,6 +81,20 @@ def require_engine(args,root):
 def result_run(root, name, cmd, timeout, expected_report=None, directory=None):
     directory=directory or run_dir(root,name)
     env=None
+    profile_path=None
+    if name in ('play_test','headless_smoke_only') and sys.platform=='win32':
+        from safe_process import environment, PROBE, verify_profile
+        import secrets
+        env=environment(directory)
+        token=secrets.token_hex(12)
+        probe=directory/'probe.gd'
+        probe.write_text(PROBE,encoding='utf8')
+        rc,log,expired=invoke([cmd[0],'--headless','--path',str(root),'--script',str(probe)],
+                              root,20,dict(env,SAFE_SENTINEL=token))
+        (directory/'profile.log').write_text(log,encoding='utf8')
+        if rc or expired or ERROR_RE.search(log):
+            raise Failure('Isolated profile probe failed')
+        profile_path=str(verify_profile(directory,token))
     if name in ('play_test','headless_smoke_only') and sys.platform.startswith('linux'):
         env=os.environ.copy(); profile=directory/'profile'; profile.mkdir()
         for key,child in [('XDG_DATA_HOME','data'),('XDG_CONFIG_HOME','config'),('XDG_CACHE_HOME','cache')]:
@@ -89,6 +103,8 @@ def result_run(root, name, cmd, timeout, expected_report=None, directory=None):
     (directory/'engine.log').write_text(output,encoding='utf-8')
     errors=ERROR_RE.findall(output)
     result={'operation':name,'timestamp':stamp(),'command':cmd,'exit_code':code,'timeout':timed_out,'error_markers':len(errors),'log':str(directory/'engine.log'),'status':'PASS' if code==0 and not errors and not timed_out else 'FAIL'}
+    if profile_path:
+        result['verified_user_dir']=profile_path
     if expected_report:
         if not expected_report.is_file(): result.update(status='FAIL',reason='Native report missing')
         else:
@@ -337,6 +353,10 @@ def main(argv=None):
         emit({'status':'BLOCKED','reason':str(exc)}); return 2
 
 if __name__=='__main__':
+    sys.modules.setdefault('harness',sys.modules[__name__])
+    if sys.platform=='win32' and '--graphical' in sys.argv:
+        import background
+        background.isolate()
     if hasattr(sys.stdout, 'reconfigure'): sys.stdout.reconfigure(encoding='utf-8')
     sys.exit(main())
 

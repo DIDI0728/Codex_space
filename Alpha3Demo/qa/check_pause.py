@@ -10,14 +10,20 @@ def verify(condition, message):
     if not condition:
         raise ValueError(message)
 
-def check(run, size):
+def check(run, size, scenario='pause.json'):
     def read(name):
         return json.loads((run/name).read_text(encoding='utf8'))
     request, result = read('request.json'), read('result.json')
-    spec = json.loads(Path(__file__).with_name('pause.json').read_text(encoding='utf8'))
+    spec = json.loads(Path(__file__).with_name(scenario).read_text(encoding='utf8'))
     verify(all(request[k]==v for k,v in spec.items()), 'different test')
     verify(result['status']=='PASS' and '--fixed-fps' in result['command'], 'run failed or not fixed')
     steps = result['native_report']['steps']
+    if scenario=='safe_pause.json':
+        verify(result['native_report']['window_size']==size, 'OS window dimensions')
+        verify(Path(result['native_report']['user_dir'])==Path(result['verified_user_dir']), 'profile mismatch')
+        # 480x270 canvas_items, integer scaling with aspect keep.
+        scale = min(size[0]//480,size[1]//270)
+        size = [480*scale,270*scale]
     verify(len(steps)==len(spec['steps']), 'incomplete')
     traces = {}
     for action, step in zip(spec['steps'], steps):
@@ -51,5 +57,6 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('run',type=Path)
     parser.add_argument('size')
+    parser.add_argument('--scenario',choices=['pause.json','safe_pause.json'],default='pause.json')
     args=parser.parse_args()
-    check(args.run,list(map(int,args.size.split('x'))))
+    check(args.run,list(map(int,args.size.split('x'))),args.scenario)

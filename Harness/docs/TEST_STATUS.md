@@ -48,3 +48,9 @@ $h = 'tools/ai_godot/harness.py'
 ```
 
 最后一条是预期失败。review.ps1 仅用于本轮指定证据生成联系表。编辑器写入命令是在只读命令后加 --apply qa/hud_patch.json，仅用于新的未加 Pause 的 A3 副本。重现时在新目录从 CodexGame 取原 game/main.tscn，再带上 A3 其余源码，禁止覆盖现有工程。第二工程将场景和计划替换成 res://demo.tscn 与 qa/edit.json。
+
+## A3-SAFE-02 · T3 · 2026-12-21
+
+范围依据为共享编辑协议、外部资源保存和暂停交互。执行记录在 Safe02。isolated 是最终《渡火》预演，game/runs.json 对应 3×13 暂停、25 通关、6 实时键盘断言。每组 32 个跑动样本与 4 个暂停样本。960×720 窗口对应 960×540 内容区，纵向偏移 90。视觉审查见交付包 evidence/visual_review.json。isolated_suite 为后台小夹具，final/uid、verify/concurrent、verify/external 和 boundary 为专项验证。提交包 acceptance.json 为总索引。
+原始失败保留。suite/uid 的保存重入崩溃增加防重入后重测，fixture 自动规范化触发额外配置变化后修正新夹具格式，运行中注入拼写修正。candidate 首轮 960 移动中断，另一次 4:3 将窗口误作内容区大小。隔离桌面后按窗口和视口分别验证，保留原运动与帧断言。无项目级全量、导出、多设备或保存函数内部中断测试。
+

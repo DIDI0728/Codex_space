@@ -6,3 +6,8 @@
 
 ## 2.0.0-alpha.3-dev · 2026-12-21
 新增 opt-in 编辑器实例放置和文本修改、撤销重做、重开校验，play-test 支持 trace 与 --resolution，补充按键释放和负例测试。Demo 暂停场景及实际用例见 docs/PROJECT_STATE.md。
+
+## 2026-12-21 · A3-SAFE-02
+
+开发版保留 2.0.0-alpha.3-dev。新增新副本预演、绑定审批、进程审计、故障验证、后台图形测试和 Windows 用户数据实测。旧 live 写入口关闭，详见 Harness/docs/A3_SAFE_02.md。
+

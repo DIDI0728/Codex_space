@@ -1,0 +1,240 @@
+{
+  "scene": "res://game/main.tscn",
+  "steps": [
+    {
+      "type": "wait",
+      "frames": 6
+    },
+    {
+      "type": "assert",
+      "node": "HUD/Pause",
+      "property": "visible",
+      "value": false
+    },
+    {
+      "type": "screenshot",
+      "name": "before_pause"
+    },
+    {
+      "type": "key",
+      "name": "D",
+      "pressed": true
+    },
+    {
+      "type": "trace",
+      "node": "Fox/Sprite",
+      "name": "stride",
+      "frames": 32
+    },
+    {
+      "type": "key",
+      "name": "D",
+      "pressed": false
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "collected",
+      "value": 1
+    },
+    {
+      "type": "key",
+      "name": "Escape",
+      "pressed": true
+    },
+    {
+      "type": "key",
+      "name": "Escape",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 2
+    },
+    {
+      "type": "assert",
+      "node": "HUD/Pause",
+      "property": "visible",
+      "value": true
+    },
+    {
+      "type": "assert",
+      "node": "HUD/Pause/Card/Rows/Heading",
+      "property": "text",
+      "value": "游戏暂停"
+    },
+    {
+      "type": "screenshot",
+      "name": "paused"
+    },
+    {
+      "type": "key",
+      "name": "A",
+      "pressed": true
+    },
+    {
+      "type": "key",
+      "name": "R",
+      "pressed": true
+    },
+    {
+      "type": "key",
+      "name": "R",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 2
+    },
+    {
+      "type": "trace",
+      "node": "Fox/Sprite",
+      "name": "frozen",
+      "frames": 4
+    },
+    {
+      "type": "wait",
+      "frames": 10
+    },
+    {
+      "type": "key",
+      "name": "A",
+      "pressed": false
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "collected",
+      "value": 1
+    },
+    {
+      "type": "assert",
+      "node": "HUD/Pause",
+      "property": "visible",
+      "value": true
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "x",
+      "op": "gt",
+      "value": 100,
+      "tolerance": 0.2
+    },
+    {
+      "type": "click",
+      "x": 270,
+      "y": 251
+    },
+    {
+      "type": "wait",
+      "frames": 3
+    },
+    {
+      "type": "assert",
+      "node": "HUD/Pause",
+      "property": "visible",
+      "value": false
+    },
+    {
+      "type": "key",
+      "name": "A",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 10
+    },
+    {
+      "type": "key",
+      "name": "A",
+      "pressed": false
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "x",
+      "op": "lt",
+      "value": 100
+    },
+    {
+      "type": "screenshot",
+      "name": "resumed"
+    },
+    {
+      "type": "key",
+      "name": "Escape",
+      "pressed": true
+    },
+    {
+      "type": "key",
+      "name": "Escape",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 2
+    },
+    {
+      "type": "assert",
+      "node": "HUD/Pause",
+      "property": "visible",
+      "value": true
+    },
+    {
+      "type": "key",
+      "name": "Escape",
+      "pressed": true
+    },
+    {
+      "type": "key",
+      "name": "Escape",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 2
+    },
+    {
+      "type": "assert",
+      "node": "HUD/Pause",
+      "property": "visible",
+      "value": false
+    },
+    {
+      "type": "key",
+      "name": "R",
+      "pressed": true
+    },
+    {
+      "type": "key",
+      "name": "R",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 2
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "x",
+      "op": "approx",
+      "value": 36,
+      "tolerance": 0.2
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "collected",
+      "value": 0
+    },
+    {
+      "type": "screenshot",
+      "name": "reset"
+    }
+  ]
+}

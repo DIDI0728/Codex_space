@@ -86,3 +86,8 @@ demo 包含真正的 `.tscn`、`CharacterBody2D`、`AnimatedSprite2D`、`Collisi
 - 本次没有完成直接操作已打开的 Godot 编辑器、完整资源视觉语义分类模型、通用自动化 UI 操作、全面质量检查器、构建发布工具或 MCP 集成。这些在本地 POC 完成后按需求新增。依赖评估见 `docs/ai_harness/ROADMAP.md`。
 
 
+
+## A3-SAFE-02 受控预演
+
+当前 Windows 工具入口和恢复方法见 [ADR](../Harness/docs/A3_SAFE_02.md)。使用直接图形程序作为 GODOT_BIN，safe_edit.py 的 plan 和 preview 分步执行。旧 live.py 写入已关闭。候选位于工作区 Safe02/isolated/project，游戏源码入口仍为 game/main.tscn。
+

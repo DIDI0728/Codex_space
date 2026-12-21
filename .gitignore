@@ -14,3 +14,7 @@ Alpha2Evidence/api/
 *.key
 *.pfx
 export_credentials.cfg
+/Safe02/*/
+/Safe02/*.log
+/Safe02/*.json
+/Godot_AI_Review_Package/

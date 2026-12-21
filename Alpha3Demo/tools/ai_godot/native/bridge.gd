@@ -36,6 +36,11 @@ func _run() -> void:
 		_: result = _fail("Unknown operation")
 	result["godot_version"] = Engine.get_version_info().get("string", "unknown")
 	result["operation"] = request.get("operation")
+	if request.get("graphical", false):
+		var window := DisplayServer.window_get_size()
+		result["window_size"] = [window.x, window.y]
+		result["viewport_transform"] = str(root.get_final_transform())
+		result["user_dir"] = ProjectSettings.globalize_path("user://")
 	var report = FileAccess.open(str(request.get("report", "")), FileAccess.WRITE)
 	if report == null:
 		push_error("Cannot write report")

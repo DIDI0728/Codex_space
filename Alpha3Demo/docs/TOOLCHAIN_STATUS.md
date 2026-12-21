@@ -14,3 +14,13 @@ Windows x64，Godot 4.8.stable.official.6b1d9928d，Compatibility，Python 3.13.
 
 ## Alpha 3 开发状态
 本地增量见 [能力矩阵与实测](../../Harness/docs/TEST_STATUS.md)。上表仅记录 Alpha 2。
+
+## A3-SAFE-02 · Windows 4.8
+
+|能力|范围|证据|
+|---|---|---|
+|预演与全目录清点|LIMITED · 可信本地工程，标签与单实例|isolated、isolated_suite/normal|
+|异常拒绝|VERIFIED · 脏场景、运行中、断连、超时、冲突与过期计划样本|acceptance.json S03–S09|
+|用户数据与图形验证|VERIFIED · 专用 APPDATA、哨兵、独立桌面和三种尺寸|S10、S11|
+|外部资源自动采用、保存函数内部故障|UNVERIFIED|S02 仅拒绝，S09 仅调用前与返回后|
+
