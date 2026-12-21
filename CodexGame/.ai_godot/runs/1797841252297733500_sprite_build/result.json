@@ -1,0 +1,57 @@
+{
+  "operation": "sprite_build",
+  "timestamp": "2026-12-21T08:20:52.694710+00:00",
+  "command": [
+    ".\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe",
+    "--path",
+    ".\\CodexGame",
+    "--headless",
+    "--script",
+    "res://tools/ai_godot/native/bridge.gd",
+    "--",
+    ".\\CodexGame\\.ai_godot\\runs\\1797841252297733500_sprite_build\\request.json"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "error_markers": 0,
+  "log": ".\\CodexGame\\.ai_godot\\runs\\1797841252297733500_sprite_build\\engine.log",
+  "status": "PASS",
+  "native_report": {
+    "animations": [
+      {
+        "fps": 5.0,
+        "frames": 6,
+        "loop": true,
+        "name": "idle",
+        "regions_verified": 6
+      },
+      {
+        "fps": 12.0,
+        "frames": 6,
+        "loop": true,
+        "name": "run",
+        "regions_verified": 6
+      },
+      {
+        "fps": 9.0,
+        "frames": 6,
+        "loop": false,
+        "name": "rise",
+        "regions_verified": 6
+      },
+      {
+        "fps": 8.0,
+        "frames": 6,
+        "loop": true,
+        "name": "fall",
+        "regions_verified": 6
+      }
+    ],
+    "godot_version": "4.8-stable (official)",
+    "note": "Native resource saved/reloaded; not animation quality acceptance.",
+    "operation": "sprite_build",
+    "resource": "res://art/fox.tres",
+    "status": "PASS",
+    "visual_playback": "NOT RUN"
+  }
+}

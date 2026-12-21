@@ -1,0 +1,241 @@
+--- alpha1/README.md
++++ alpha2/README.md
+@@ -81,3 +81,7 @@
+ - Godot CLI 调用会启动可信工程代码，导入还可能执行项目的编辑器工具/插件；需要隔离验证和授权。关闭可能覆盖资源的正在编辑的场景，检查文件差异；不要同时运行多个写入任务。
+ - 命令返回码：0 表示命令定义范围通过/报告成功生成；1 表示检测失败或候选需复核；2 表示参数、环境或前置条件阻塞。doctor、scan、sprite-plan 的 0 不等于语义识别或游戏功能通过；原生结果须存在，错误日志和超时不能被退出码 0 掩盖。字面量检查可能误报或漏报。
+ - 本次没有完成直接操作已打开的 Godot 编辑器、完整资源视觉语义分类模型、通用自动化 UI 操作、全面质量检查器、构建发布工具或 MCP 集成。这些在本地 POC 完成后按需求新增。依赖评估见 `docs/ai_harness/ROADMAP.md`。
++
++## Windows 实测更新 · V2.0 Alpha 2
++
++本目录已接入《渡火》。双击 Play.cmd，A/D 或方向键移动，空格跳跃，R 重开。[实际验证报告](docs/ai_harness/ALPHA2.md) · [环境和复跑命令](docs/TOOLCHAIN_STATUS.md) · [资源许可](docs/THIRD_PARTY.md)。上文 Alpha 1 验证状态是历史基线。
+--- alpha1/docs/ai_harness/ROADMAP.md
++++ alpha2/docs/ai_harness/ROADMAP.md
+@@ -34,3 +34,7 @@
+ | 2.0 正式 | 真实小型游戏完整开发验证及规范修订 | 可重复执行、重大缺陷关闭、实际玩家体验和交付门禁 | 待执行 |
+ 
+ 没有预先安装任何第三方 MCP、Godot 编辑器插件或测试框架。没有承诺所有 Godot 4.x 小版本兼容；当前需要在真实环境完成兼容测试。
++
++## 2026-12-21 现场状态更新
++
++Alpha 2 已在 Windows Godot 4.8 完成独立 Demo 与小型游戏验证，详见 [实际报告](ALPHA2.md)。原表保留 Alpha 1 时点。已覆盖部分 Alpha 3 的离线视觉审查，尚未验证实时编辑器操作、跨版本兼容和发布。
+--- alpha1/docs/ai_harness/WORKFLOW.md
++++ alpha2/docs/ai_harness/WORKFLOW.md
+@@ -42,3 +42,10 @@
+ - T2 新增角色：确认原生 CharacterBody2D、CollisionShape2D、AnimatedSprite2D 和 InputMap；配置帧资源并测试移动/碰撞/动画。测试报告中需区分已生成、已加载和实际交互/视觉验证。
+ - T3 公共资源或共享公式：结合实际依赖扩大测试范围，现有工具不自动推导所有依赖。记录人工/AI 审查。
+ - T4 发布：仍依 V1.8 完整门禁。当前工具未实现打包验收，不得标完成。
++
++## Alpha 2 现场扩展
++
++- scan --directory Resource --zip 在内存解码一层 ZIP 成员，不落地解压。不传 --zip 时列出发现的包。超过 5000 成员、256 MiB 解压总量、32 MiB 单图等预算会拒绝。核对 decoded 与 images，并看各项状态。GIF 扫描记录多帧时长，默认缩略图仍仅首帧。
++- sprite-plan 对小格做整数最近邻放大，sprite-build 记录 regions_verified。
++- play-test 新增可选 --fixed-fps（60），以及 {"type":"key","name":"Space","pressed":true}。释放键另写 false。向 Godot 输入队列注入，逻辑码和物理码同值。操作和截图本身也可能推进帧。固定步长不代表实时性能。验证入口见 [本机说明](../TOOLCHAIN_STATUS.md)。
++
+--- alpha1/docs/standards/GODOT_AI_STANDARD.md
++++ alpha2/docs/standards/GODOT_AI_STANDARD.md
+@@ -2007,3 +2007,11 @@
+ 本章版本状态、门禁、证据清单、迁移及恢复策略为工程约定，不代表 Godot 或所有商店的统一强制标准。本次制定规范未进行真实游戏导出、签名、渠道上传、设备测试或迁移演练。
+ 
+ **执行原则：先利用引擎已有能力，再补充游戏自身需求；让工程不仅可以运行，还可以被人接手、编辑和持续开发。**
++
++## V1.8 项目补充 · Alpha 2 验证
++
++1. 素材目录有压缩包时，清点容器与内容分开记录。零命中要核查归档和忽略路径。只读 ZIP 扫描保留成员哈希，按图片实际内容、方向、边界及时间轴核验，不以排序决定动作配对。
++2. 资产许可审查单列 AI 创作、训练、商用、修改和再分发条件。存在明确用途冲突时隔离原件，记录获权需求和替代资源，不把技术上能导入视作授权。
++3. 多行图集重载逐帧核对源图、区域与 filter_clip。小图提供整数放大的编号预览。断言应覆盖到达触发区的坐标、信号生效后的业务状态和可见反馈。碰撞正确也要查看边界画面。
++4. 区分 action、引擎 key、视口点击和系统硬件。定步复现要记录步长和输入时机，保留初次失败与复测编号。图形输出需另记审查人或 AI、范围和发现，不回写原始报告。
++
+--- alpha1/tools/ai_godot/harness.py
++++ alpha2/tools/ai_godot/harness.py
+@@ -1,10 +1,10 @@
+ #!/usr/bin/env python3
+ """Local, explicit Godot automation. No downloads, network server or implicit edits."""
+ from __future__ import annotations
+-import argparse, datetime as dt, hashlib, json, os, re, shutil, subprocess, sys, time
++import zipfile, argparse, datetime as dt, hashlib, json, os, re, shutil, subprocess, sys, time
+ from pathlib import Path
+ 
+-VERSION = '2.0.0-alpha.1'
++VERSION = '2.0.0-alpha.2'
+ HERE = Path(__file__).resolve().parent
+ IMAGE_EXT = {'.png','.jpg','.jpeg','.webp','.bmp','.gif','.tga','.svg','.exr','.dds','.ktx','.hdr','.avif'}
+ SKIP = {'.git','.godot','.ai_godot','__pycache__','.venv','node_modules'}
+@@ -107,7 +107,8 @@
+     script=HERE/'native'/'bridge.gd'
+     if not script.is_relative_to(root): raise Failure('Copy tools/ai_godot into project before running native commands.')
+     cmd=[binary,'--path',str(root)]
+-    if not graphical: cmd+=['--headless']
++    if not graphical: cmd+=['--headless']
++    if op=='play_test' and args.fixed_fps: cmd+=['--fixed-fps','60']
+     cmd+=['--script',res(root,script),'--',str(request_path)]
+     return result_run(root,op,cmd,args.timeout,report,directory)
+ 
+@@ -148,6 +149,24 @@
+     Image,Draw,Ops=pillow(); start=within(root,args.directory)
+     if not start.is_dir(): raise Failure(f'Not a directory: {start}')
+     directory=run_dir(root,'assets'); records=[]; thumbs=[]; hashes={}; pages=[]
++    import io
++    archives=[]
++    def sources():
++        for path in iterfiles(root,start):
++            if path.suffix.lower() in IMAGE_EXT:
++                yield res(root,path),path,path.stat().st_size,hash_file(path)
++            elif path.suffix.lower()=='.zip':
++                archives.append(res(root,path))
++                if not args.zip: continue
++                with zipfile.ZipFile(path) as z:
++                    entries=z.infolist()
++                    if len(entries)>5000 or sum(e.file_size for e in entries)>256*1024**2:
++                        raise Failure('Archive exceeds scan budget')
++                    for e in entries:
++                        if e.is_dir() or Path(e.filename).suffix.lower() not in IMAGE_EXT: continue
++                        if e.file_size>32*1024**2: raise Failure('Image exceeds ZIP member budget')
++                        data=z.read(e)
++                        yield res(root,path)+'!/'+e.filename,io.BytesIO(data),len(data),hashlib.sha256(data).hexdigest()
+     def flush():
+         if not thumbs: return
+         page=Image.new('RGB',(960,((len(thumbs)+3)//4)*172),(28,31,38)); draw=Draw.Draw(page)
+@@ -156,20 +175,29 @@
+             page.paste(thumb,(x+(240-thumb.width)//2,y+(140-thumb.height)//2))
+             draw.text((x+8,y+143),record_id,fill='white')
+         path=directory/f'contact_{len(pages)+1:03d}.png'; page.save(path); pages.append(path.name); thumbs.clear()
+-    for p in iterfiles(root,start):
+-        if p.suffix.lower() not in IMAGE_EXT: continue
+-        rid=f'A{len(records)+1:05d}'; digest=hash_file(p)
+-        item={'id':rid,'path':res(root,p),'sha256':digest,'bytes':p.stat().st_size,'semantic_status':'UNREVIEWED','suggested_role':None,'confidence':None,'duplicate_of':hashes.get(digest)}; hashes.setdefault(digest,rid)
++    for path,p,size,digest in sources():
++        rid=f'A{len(records)+1:05d}'
++        item={'id':rid,'path':path,'sha256':digest,'bytes':size,'semantic_status':'UNREVIEWED','suggested_role':None,'confidence':None,'duplicate_of':hashes.get(digest)}; hashes.setdefault(digest,rid)
+         try:
+             with Image.open(p) as img:
++                if img.width*img.height>24_000_000: raise ValueError('Image exceeds pixel budget')
+                 rgba=img.convert('RGBA'); alpha=rgba.getchannel('A')
+                 item.update(width=img.width,height=img.height,format=img.format,has_alpha_channel=('A' in img.getbands() or 'transparency' in img.info),has_transparency=alpha.getextrema()[0]<255,alpha_bbox=alpha.getbbox(),frames=getattr(img,'n_frames',1),decode_status='PASS')
++                if item['frames']>1:
++                    if img.width*img.height*item['frames']>60_000_000 or item['frames']>2000:
++                        raise ValueError('Animation exceeds frame budget')
++                    item['duration_ms']=[]
++                    for i in range(item['frames']):
++                        img.seek(i)
++                        img.load()
++                        item['duration_ms'].append(img.info.get('duration'))
+                 rgba.thumbnail((224,138)); tile=Image.new('RGB',rgba.size,(76,82,92)); tile.paste(rgba,mask=rgba.getchannel('A')); thumbs.append((tile,rid))
+                 if len(thumbs)==24: flush()
+         except (OSError,ValueError,Image.DecompressionBombError) as exc: item.update(decode_status='BLOCKED',decode_error=str(exc))
+         records.append(item)
+     flush(); report={'timestamp':stamp(),'directory':res(root,start),'assets':records,'contact_sheets':pages,'note':'Open contact sheets and inspect individual images; semantic labels not inferred from filenames. Undecodable formats require engine/other viewer.'}
+-    write_json(directory/'asset_catalog.json',report); emit({'catalog':str(directory/'asset_catalog.json'),'images':len(records),'decoded':sum(x['decode_status']=='PASS' for x in records),'contact_sheets':[str(directory/x) for x in pages],'semantic_review':'NOT RUN'}); return 0
++    report.update(archives=archives,zip_enabled=args.zip)
++    write_json(directory/'asset_catalog.json',report); emit({'catalog':str(directory/'asset_catalog.json'),'archives':archives,'zip_enabled':args.zip,'images':len(records),'decoded':sum(x['decode_status']=='PASS' for x in records),'contact_sheets':[str(directory/x) for x in pages],'semantic_review':'NOT RUN'}); return 0
+ 
+ def checked_plan(root,plan):
+     if not isinstance(plan,dict): raise Failure('Plan must be an object')
+@@ -204,7 +232,7 @@
+         if height>20000 or width*height>30_000_000: raise Failure('Grid preview too large; split into smaller batches')
+         sheet=Image.new('RGB',(width,height),(27,30,37)); draw=Draw.Draw(sheet)
+         for i in range(args.rows*args.cols):
+-            x=(i%args.cols)*cw; y=(i//args.cols)*ch; frame=img.crop((x,y,x+cw,y+ch)); bbox=frame.getchannel('A').getbbox(); entries.append({'index':i,'region':[x,y,cw,ch],'alpha_bbox':bbox,'fully_transparent':bbox is None,'pixel_hash':hashlib.sha256(frame.tobytes()).hexdigest()}); frame.thumbnail((132,132),Image.Resampling.NEAREST); dx=i%min(args.cols,8)*144; dy=i//min(args.cols,8)*162; sheet.paste(frame,(dx+(144-frame.width)//2,dy+(140-frame.height)//2),frame); draw.text((dx+5,dy+142),str(i),fill='white')
++            x=(i%args.cols)*cw; y=(i//args.cols)*ch; frame=img.crop((x,y,x+cw,y+ch)); bbox=frame.getchannel('A').getbbox(); entries.append({'index':i,'region':[x,y,cw,ch],'alpha_bbox':bbox,'fully_transparent':bbox is None,'pixel_hash':hashlib.sha256(frame.tobytes()).hexdigest()}); scale=min(132//cw,132//ch); frame=frame.resize((cw*scale,ch*scale),Image.Resampling.NEAREST) if scale>1 else frame; frame.thumbnail((132,132),Image.Resampling.NEAREST); dx=i%min(args.cols,8)*144; dy=i//min(args.cols,8)*162; sheet.paste(frame,(dx+(144-frame.width)//2,dy+(140-frame.height)//2),frame); draw.text((dx+5,dy+142),str(i),fill='white')
+         sheet.save(d/'frames.png')
+     plan['review_status']='UNREVIEWED'; write_json(d/'plan.json',plan); write_json(d/'frame_metrics.json',entries)
+     emit({'plan':str(d/'plan.json'),'preview':str(d/'frames.png'),'metrics':str(d/'frame_metrics.json'),'note':'Inspect all frames; edit plan order/FPS and set review_status=REVIEWED only after visual inspection. Source not modified.'}); return 0
+@@ -275,12 +303,12 @@
+ def parse(argv=None):
+     p=argparse.ArgumentParser(description=f'Godot AI Harness {VERSION}'); p.add_argument('--project',default='.',help='Project directory'); p.add_argument('--godot',help='Godot 4 executable'); p.add_argument('--timeout',type=int,default=120); sub=p.add_subparsers(dest='command',required=True)
+     for name,func in [('doctor',doctor),('import',import_project)]: sub.add_parser(name).set_defaults(func=func)
+-    s=sub.add_parser('scan'); s.add_argument('--directory',default='assets'); s.set_defaults(func=scan)
++    s=sub.add_parser('scan'); s.add_argument('--directory',default='assets'); s.add_argument('--zip',action='store_true',help='Read image members in memory without extracting'); s.set_defaults(func=scan)
+     s=sub.add_parser('sprite-plan'); s.add_argument('image'); s.add_argument('output'); s.add_argument('--rows',type=int,required=True); s.add_argument('--cols',type=int,required=True); s.add_argument('--animation',action='append',required=True); s.set_defaults(func=sprite_plan)
+     s=sub.add_parser('sprite-build'); s.add_argument('plan'); s.set_defaults(func=sprite_build)
+     s=sub.add_parser('scene-build'); s.add_argument('spec'); s.set_defaults(func=scene_build)
+     s=sub.add_parser('inspect'); s.add_argument('scene'); s.set_defaults(func=inspect_scene)
+-    s=sub.add_parser('play-test'); s.add_argument('spec'); s.add_argument('--graphical',action='store_true'); s.add_argument('--test-data-safe',action='store_true',help='Confirm a disposable profile/save environment'); s.set_defaults(func=play_test)
++    s=sub.add_parser('play-test'); s.add_argument('spec'); s.add_argument('--graphical',action='store_true'); s.add_argument('--test-data-safe',action='store_true',help='Confirm a disposable profile/save environment'); s.add_argument('--fixed-fps',action='store_true',help='Run scenario at 60 simulation ticks per second, without real-time sync'); s.set_defaults(func=play_test)
+     s=sub.add_parser('check'); s.add_argument('files',nargs='+'); s.set_defaults(func=check)
+     s=sub.add_parser('smoke'); s.add_argument('--scene'); s.add_argument('--frames',type=int,default=120); s.add_argument('--test-data-safe',action='store_true'); s.set_defaults(func=smoke)
+     return p.parse_args(argv)
+@@ -290,9 +318,10 @@
+         args=parse(argv)
+         if not 1<=args.timeout<=3600: raise Failure('Timeout must be 1–3600 seconds')
+         return args.func(args,resolve_project(args.project))
+-    except (Failure,OSError,ValueError,KeyError,TypeError) as exc:
++    except (Failure,OSError,ValueError,KeyError,TypeError,zipfile.BadZipFile,RuntimeError) as exc:
+         emit({'status':'BLOCKED','reason':str(exc)}); return 2
+ 
+ if __name__=='__main__':
+     if hasattr(sys.stdout, 'reconfigure'): sys.stdout.reconfigure(encoding='utf-8')
+     sys.exit(main())
++
+--- alpha1/tools/ai_godot/native/bridge.gd
++++ alpha2/tools/ai_godot/native/bridge.gd
+@@ -100,10 +100,19 @@
+ 	var loaded = ResourceLoader.load(output, "SpriteFrames", ResourceLoader.CACHE_MODE_IGNORE) as SpriteFrames
+ 	if loaded == null:
+ 		return _fail("Saved resource could not be reloaded")
+-	for item in summary:
++	for a in range(summary.size()):
++		var item = summary[a]
+ 		var name = StringName(item["name"])
+ 		if not loaded.has_animation(name) or loaded.get_frame_count(name) != item["frames"] or not is_equal_approx(loaded.get_animation_speed(name), item["fps"]) or loaded.get_animation_loop(name) != item["loop"]:
+ 			return _fail("Saved animation verification failed")
++		var indices = request["animations"][a]["frames"]
++		for i in range(indices.size()):
++			var index = int(indices[i])
++			var tile = loaded.get_frame_texture(name, i) as AtlasTexture
++			var region = Rect2((index % cols) * cw, floor(float(index) / cols) * ch, cw, ch)
++			if tile == null or tile.atlas == null or tile.atlas.resource_path != image_path or tile.region != region or not tile.filter_clip:
++				return _fail("Reloaded atlas mismatch at %s frame %d" % [name, i])
++		item["regions_verified"] = indices.size()
+ 	return {"status": "PASS", "resource": output, "animations": summary, "visual_playback": "NOT RUN", "note": "Native resource saved/reloaded; not animation quality acceptance."}
+ 
+ func _has_property(object: Object, key: String) -> bool:
+@@ -301,6 +310,17 @@
+ 					Input.parse_input_event(event)
+ 					if pressed and not actions.has(action): actions.append(action)
+ 					elif not pressed: actions.erase(action)
++					await process_frame
++			"key":
++				var code = OS.find_keycode_from_string(str(step.get("name", "")))
++				if code == KEY_NONE or typeof(step.get("pressed")) != TYPE_BOOL:
++					result = _fail("Key needs a valid key name and boolean pressed")
++				else:
++					var key_event = InputEventKey.new()
++					key_event.keycode = code
++					key_event.physical_keycode = code
++					key_event.pressed = step["pressed"]
++					Input.parse_input_event(key_event)
+ 					await process_frame
+ 			"click":
+ 				var pos = Vector2(float(step.get("x", 0)), float(step.get("y", 0)))
+--- alpha1/tools/ai_godot/tests/test_harness.py
++++ alpha2/tools/ai_godot/tests/test_harness.py
+@@ -24,6 +24,29 @@
+         records=h.read_json(Path(report['catalog']))['assets']; self.assertTrue(any(r['duplicate_of'] for r in records)); self.assertTrue(all(r['semantic_status']=='UNREVIEWED' for r in records)); self.assertTrue(Path(report['contact_sheets'][0]).is_file()); self.assertEqual(h.hash_file(self.sheet),self.original)
+     def test_sprite_grid(self):
+         path,result=self.plan(); p=h.read_json(path); self.assertEqual((p['cell_width'],p['cell_height']),(16,16)); self.assertEqual(p['animations'][0]['frames'],list(range(8))); self.assertEqual(p['source_sha256'],self.original); m=h.read_json(Path(result['metrics'])); self.assertEqual(len(m),8); self.assertEqual(m[-1]['region'],[112,0,16,16]); self.assertTrue(m[-1]['fully_transparent']); self.assertEqual(h.hash_file(self.sheet),self.original)
++    def test_zip_no_extraction_and_animation(self):
++        import zipfile
++        data=io.BytesIO()
++        Image.new('RGB',(6,5),'red').save(data,format='GIF',save_all=True,
++            append_images=[Image.new('RGB',(6,5),'green')],duration=[80,120])
++        with zipfile.ZipFile(self.root/'assets'/'images.zip','w') as z:
++            z.writestr('../outside.png',self.sheet.read_bytes())
++            z.writestr('a/b.gif',data.getvalue())
++        self.assertEqual(self.call('scan')[1]['images'],1)
++        code,report=self.call('scan','--zip')
++        self.assertEqual((code,report['decoded']),(0,3))
++        items=h.read_json(Path(report['catalog']))['assets']
++        self.assertEqual(next(a for a in items if a['format']=='GIF')['duration_ms'],[80,120])
++        self.assertFalse((self.root/'outside.png').exists())
++        self.assertFalse((self.root/'assets'/'a').exists())
++    def test_bad_zip_blocked(self):
++        (self.root/'assets'/'bad.zip').write_bytes(b'bad')
++        self.assertEqual(self.call('scan','--zip')[0],2)
++    def test_preview_nearest_enlargement(self):
++        _,result=self.plan()
++        with Image.open(result['preview']) as preview:
++            self.assertEqual(preview.getpixel((33,23)),(10,20,30))
++            self.assertEqual(preview.getpixel((32,21)),(27,30,37))
+     def test_non_divisible_grid(self):
+         code,_=self.call('sprite-plan','assets/乱名.png','assets/frames.tres','--rows','1','--cols','7','--animation','walk:0:10:true'); self.assertEqual(code,2)
+     def test_plan_requires_review(self):

@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://art/fox.tres" id="1_33mh6"]
+
+[ext_resource type="Script" path="res://game/fox.gd" id="2"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yp33u"]
+size = Vector2(14, 24)
+
+[node name="Fox" type="CharacterBody2D" unique_id=120125637]
+script = ExtResource("2")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=372416203]
+position = Vector2(0, -15)
+sprite_frames = ExtResource("1_33mh6")
+animation = &"idle"
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=2010264186]
+position = Vector2(0, -12)
+shape = SubResource("RectangleShape2D_yp33u")
+

@@ -1,0 +1,27 @@
+{
+  "image": "res://assets/demo_sheet.png",
+  "output": "res://assets/generated_frames.tres",
+  "rows": 1,
+  "cols": 8,
+  "animations": [
+    {
+      "name": "walk",
+      "fps": 10.0,
+      "loop": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "cell_width": 32,
+  "cell_height": 32,
+  "source_sha256": "4a64879b405960f9bc0c8709e0bc6fdeed647c959498a1cb728a934acb7d122b",
+  "review_status": "UNREVIEWED"
+}

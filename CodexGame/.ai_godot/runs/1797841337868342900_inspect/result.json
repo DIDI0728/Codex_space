@@ -1,0 +1,57 @@
+{
+  "operation": "inspect",
+  "timestamp": "2026-12-21T08:22:18.262936+00:00",
+  "command": [
+    ".\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe",
+    "--path",
+    ".\\CodexGame",
+    "--headless",
+    "--script",
+    "res://tools/ai_godot/native/bridge.gd",
+    "--",
+    ".\\CodexGame\\.ai_godot\\runs\\1797841337868342900_inspect\\request.json"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "error_markers": 0,
+  "log": ".\\CodexGame\\.ai_godot\\runs\\1797841337868342900_inspect\\engine.log",
+  "status": "PASS",
+  "native_report": {
+    "connection_count": 0,
+    "dependencies": [
+      "res://art/fox.tres",
+      "res://game/fox.gd"
+    ],
+    "godot_version": "4.8-stable (official)",
+    "nodes": [
+      {
+        "path": ".",
+        "properties": [
+          "script"
+        ],
+        "type": "CharacterBody2D"
+      },
+      {
+        "path": "./Sprite",
+        "properties": [
+          "position",
+          "sprite_frames",
+          "animation"
+        ],
+        "type": "AnimatedSprite2D"
+      },
+      {
+        "path": "./Shape",
+        "properties": [
+          "position",
+          "shape"
+        ],
+        "type": "CollisionShape2D"
+      }
+    ],
+    "note": "Serialized scene state only; inherited/instantiated children not expanded; no runtime claims.",
+    "operation": "inspect",
+    "scene": "res://game/fox.tscn",
+    "status": "PASS"
+  }
+}

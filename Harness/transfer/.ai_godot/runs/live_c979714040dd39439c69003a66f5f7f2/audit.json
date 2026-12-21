@@ -1,0 +1,40 @@
+{
+  "operations": [
+    {
+      "op": "inspect",
+      "seq": 0,
+      "ok": true,
+      "time": "2026-12-21T09:07:38.415667+00:00",
+      "pid": 37180
+    },
+    {
+      "op": "unsupported",
+      "seq": 1,
+      "ok": false,
+      "time": "2026-12-21T09:07:38.570243+00:00",
+      "pid": 37180
+    },
+    {
+      "op": "apply",
+      "seq": 2,
+      "ok": false,
+      "time": "2026-12-21T09:07:38.675625+00:00",
+      "pid": 37180
+    },
+    {
+      "op": "close",
+      "seq": 3,
+      "ok": true,
+      "time": "2026-12-21T09:07:38.779039+00:00",
+      "pid": 37180
+    }
+  ],
+  "command": [
+    ".\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe",
+    "--path",
+    ".\\Harness\\transfer",
+    "--editor",
+    "res://demo.tscn"
+  ],
+  "exit_code": 0
+}

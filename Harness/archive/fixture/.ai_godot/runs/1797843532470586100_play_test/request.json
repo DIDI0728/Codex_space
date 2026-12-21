@@ -1,0 +1,72 @@
+{
+  "scene": "res://demo.tscn",
+  "steps": [
+    {
+      "type": "assert",
+      "node": "Player",
+      "property": "position",
+      "component": "x",
+      "op": "approx",
+      "value": 70
+    },
+    {
+      "type": "action",
+      "name": "ui_right",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 30
+    },
+    {
+      "type": "assert",
+      "node": "Player",
+      "property": "position",
+      "component": "x",
+      "op": "gt",
+      "value": 100
+    },
+    {
+      "type": "wait",
+      "frames": 120
+    },
+    {
+      "type": "assert",
+      "node": "Player",
+      "property": "position",
+      "component": "x",
+      "op": "lte",
+      "value": 231
+    },
+    {
+      "type": "assert",
+      "node": "Player",
+      "property": "position",
+      "component": "x",
+      "op": "gte",
+      "value": 220
+    },
+    {
+      "type": "action",
+      "name": "ui_right",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 4
+    },
+    {
+      "type": "assert",
+      "node": "Player",
+      "property": "velocity",
+      "component": "x",
+      "op": "approx",
+      "value": 0
+    }
+  ],
+  "graphical": false,
+  "operation": "play_test",
+  "report": ".\\Harness\\archive\\fixture\\.ai_godot\\runs\\1797843532470586100_play_test\\native.json",
+  "artifact_dir": ".\\Harness\\archive\\fixture\\.ai_godot\\runs\\1797843532470586100_play_test",
+  "engine_version": "4.8.stable.official.6b1d9928d"
+}

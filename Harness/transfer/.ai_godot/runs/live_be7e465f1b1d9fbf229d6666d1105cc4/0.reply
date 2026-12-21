@@ -1,0 +1,108 @@
+{
+	"dirty": [],
+	"hash": "eb855ee20e1c6aa27630879e7c762196e9d6bab656c3c61d3245149d04f945fe",
+	"nodes": {
+		".": {
+			"owner": "",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "res://demo.tscn",
+			"type": "Node2D"
+		},
+		"Background": {
+			"owner": ".",
+			"source": "",
+			"type": "ColorRect"
+		},
+		"Player": {
+			"owner": ".",
+			"position": [
+				70.0,
+				140.0
+			],
+			"source": "",
+			"type": "CharacterBody2D"
+		},
+		"Player/AnimatedSprite2D": {
+			"animations": [
+				"walk"
+			],
+			"frames": "res://assets/demo_frames.tres",
+			"owner": ".",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "",
+			"type": "AnimatedSprite2D"
+		},
+		"Player/CollisionShape2D": {
+			"owner": ".",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "",
+			"type": "CollisionShape2D"
+		},
+		"UI": {
+			"owner": ".",
+			"source": "",
+			"type": "CanvasLayer"
+		},
+		"UI/Button": {
+			"owner": ".",
+			"pressed": [
+				"_on_button_pressed"
+			],
+			"source": "",
+			"text": "Click me",
+			"type": "Button"
+		},
+		"UI/Status": {
+			"owner": ".",
+			"source": "",
+			"text": "Ready",
+			"type": "Label"
+		},
+		"UI/Title": {
+			"owner": ".",
+			"source": "",
+			"text": "AI Harness | native nodes",
+			"type": "Label"
+		},
+		"Wall": {
+			"owner": ".",
+			"position": [
+				250.0,
+				150.0
+			],
+			"source": "",
+			"type": "StaticBody2D"
+		},
+		"Wall/CollisionShape2D": {
+			"owner": ".",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "",
+			"type": "CollisionShape2D"
+		},
+		"Wall/WallVisual": {
+			"owner": ".",
+			"source": "",
+			"type": "ColorRect"
+		}
+	},
+	"ok": true,
+	"pid": 44024,
+	"project": "AI Harness Demo",
+	"protocol": 1,
+	"renderer": "Windows",
+	"scene": "res://demo.tscn",
+	"seq": 0,
+	"version": "4.8-stable (official)"
+}

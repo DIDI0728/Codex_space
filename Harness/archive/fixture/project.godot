@@ -1,0 +1,17 @@
+; AI harness disposable fixture
+config_version=5
+
+[application]
+config/name="AI Harness Demo"
+run/main_scene="res://demo.tscn"
+
+[display]
+window/size/viewport_width=480
+window/size/viewport_height=300
+window/size/window_width_override=480
+window/size/window_height_override=300
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false

@@ -1,0 +1,2 @@
+# Optional image scan and sprite-plan dependency; install only with authorization.
+Pillow>=10.4,<14

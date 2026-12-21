@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "scope": [
+    "res://demo.tscn",
+    "res://player.gd",
+    "res://qa/GeneratedPlayer.tscn"
+  ],
+  "missing_candidates": [],
+  "unsupported": [],
+  "limitations": "Literal reference scan only; can include comments, dynamic paths and generated references. Not syntax, runtime or unused-resource proof."
+}

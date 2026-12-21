@@ -1,0 +1,47 @@
+{
+  "operations": [
+    {
+      "op": "inspect",
+      "seq": 0,
+      "ok": true,
+      "time": "2026-12-21T09:02:54.116990+00:00",
+      "pid": 7756
+    },
+    {
+      "op": "unsupported",
+      "seq": 1,
+      "ok": false,
+      "time": "2026-12-21T09:02:54.320643+00:00",
+      "pid": 7756
+    },
+    {
+      "op": "apply",
+      "seq": 2,
+      "ok": true,
+      "time": "2026-12-21T09:02:55.026911+00:00",
+      "pid": 7756
+    },
+    {
+      "op": "inspect",
+      "seq": 3,
+      "ok": true,
+      "time": "2026-12-21T09:02:55.079764+00:00",
+      "pid": 7756
+    },
+    {
+      "op": "close",
+      "seq": 4,
+      "ok": true,
+      "time": "2026-12-21T09:02:55.182292+00:00",
+      "pid": 7756
+    }
+  ],
+  "command": [
+    ".\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe",
+    "--path",
+    ".\\Alpha3Demo",
+    "--editor",
+    "res://game/main.tscn"
+  ],
+  "exit_code": 0
+}

@@ -1,0 +1,4 @@
+.godot/
+.ai_godot/
+__pycache__/
+Resource/*.zip

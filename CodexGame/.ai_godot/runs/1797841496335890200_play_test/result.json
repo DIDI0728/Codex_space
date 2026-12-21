@@ -1,0 +1,268 @@
+{
+  "operation": "play_test",
+  "timestamp": "2026-12-21T08:25:01.856059+00:00",
+  "command": [
+    ".\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe",
+    "--path",
+    ".\\CodexGame",
+    "--fixed-fps",
+    "60",
+    "--script",
+    "res://tools/ai_godot/native/bridge.gd",
+    "--",
+    ".\\CodexGame\\.ai_godot\\runs\\1797841496335890200_play_test\\request.json"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "error_markers": 0,
+  "log": ".\\CodexGame\\.ai_godot\\runs\\1797841496335890200_play_test\\engine.log",
+  "status": "PASS",
+  "native_report": {
+    "assertions_executed": 11,
+    "godot_version": "4.8-stable (official)",
+    "note": "Isolated scene test; not equivalent to production entry, target device or human playtest. Unexecuted steps after failure are not passed.",
+    "operation": "play_test",
+    "scene": "res://game/main.tscn",
+    "status": "PASS",
+    "steps": [
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "status": "PASS",
+        "type": "action"
+      },
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "status": "PASS",
+        "type": "action"
+      },
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "file": ".\\CodexGame\\.ai_godot\\runs\\1797841496335890200_play_test/over.png",
+        "status": "PASS",
+        "type": "screenshot",
+        "visual_review": "NOT RUN"
+      },
+      {
+        "status": "PASS",
+        "type": "action"
+      },
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "actual": 177.925277709961,
+        "expected": 178.0,
+        "node": "Fox",
+        "op": "approx",
+        "property": "position",
+        "status": "PASS",
+        "type": "assert"
+      },
+      {
+        "actual": 1,
+        "expected": 1.0,
+        "node": ".",
+        "op": "eq",
+        "property": "collected",
+        "status": "PASS",
+        "type": "assert"
+      },
+      {
+        "file": ".\\CodexGame\\.ai_godot\\runs\\1797841496335890200_play_test/skipped.png",
+        "status": "PASS",
+        "type": "screenshot",
+        "visual_review": "NOT RUN"
+      },
+      {
+        "status": "PASS",
+        "type": "action"
+      },
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "status": "PASS",
+        "type": "action"
+      },
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "actual": 2,
+        "expected": 2.0,
+        "node": ".",
+        "op": "eq",
+        "property": "collected",
+        "status": "PASS",
+        "type": "assert"
+      },
+      {
+        "status": "PASS",
+        "type": "action"
+      },
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "status": "PASS",
+        "type": "action"
+      },
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "status": "PASS",
+        "type": "action"
+      },
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "node": ".",
+        "op": "eq",
+        "property": "won",
+        "status": "PASS",
+        "type": "assert"
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "node": "Gate/Light",
+        "op": "eq",
+        "property": "visible",
+        "status": "PASS",
+        "type": "assert"
+      },
+      {
+        "actual": "还差 1 枚火种",
+        "expected": "还差 1 枚火种",
+        "node": "HUD/Hint",
+        "op": "eq",
+        "property": "text",
+        "status": "PASS",
+        "type": "assert"
+      },
+      {
+        "file": ".\\CodexGame\\.ai_godot\\runs\\1797841496335890200_play_test/locked.png",
+        "status": "PASS",
+        "type": "screenshot",
+        "visual_review": "NOT RUN"
+      },
+      {
+        "status": "PASS",
+        "type": "action"
+      },
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "actual": 463.994537353516,
+        "expected": 464.0,
+        "node": "Fox",
+        "op": "approx",
+        "property": "position",
+        "status": "PASS",
+        "type": "assert"
+      },
+      {
+        "actual": 0.0,
+        "expected": 0.0,
+        "node": "Fox",
+        "op": "approx",
+        "property": "velocity",
+        "status": "PASS",
+        "type": "assert"
+      },
+      {
+        "actual": "收集火种，点亮鸟居",
+        "expected": "收集火种，点亮鸟居",
+        "node": "HUD/Hint",
+        "op": "eq",
+        "property": "text",
+        "status": "PASS",
+        "type": "assert"
+      },
+      {
+        "file": ".\\CodexGame\\.ai_godot\\runs\\1797841496335890200_play_test/rightedge.png",
+        "status": "PASS",
+        "type": "screenshot",
+        "visual_review": "NOT RUN"
+      },
+      {
+        "status": "PASS",
+        "type": "action"
+      },
+      {
+        "status": "PASS",
+        "type": "action"
+      },
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "node": "Fox/Sprite",
+        "op": "eq",
+        "property": "flip_h",
+        "status": "PASS",
+        "type": "assert"
+      },
+      {
+        "status": "PASS",
+        "type": "action"
+      },
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "status": "PASS",
+        "type": "action"
+      },
+      {
+        "status": "PASS",
+        "type": "wait"
+      },
+      {
+        "actual": 142.925277709961,
+        "expected": 143.0,
+        "node": "Fox",
+        "op": "approx",
+        "property": "position",
+        "status": "PASS",
+        "type": "assert"
+      },
+      {
+        "file": ".\\CodexGame\\.ai_godot\\runs\\1797841496335890200_play_test/return.png",
+        "status": "PASS",
+        "type": "screenshot",
+        "visual_review": "NOT RUN"
+      }
+    ],
+    "visual_review": "NOT RUN"
+  }
+}

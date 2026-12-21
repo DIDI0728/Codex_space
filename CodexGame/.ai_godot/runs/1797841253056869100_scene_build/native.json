@@ -1,0 +1,9 @@
+{
+	"godot_version": "4.8-stable (official)",
+	"note": "Only new static scene skeleton; scripts/signals are configured separately.",
+	"operation": "scene_build",
+	"runtime": "NOT RUN",
+	"saved_node_count": 3,
+	"scene": "res://game/fox.tscn",
+	"status": "PASS"
+}

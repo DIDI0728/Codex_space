@@ -1,0 +1,15 @@
+{
+	"after": "88b603ca765815c18ce9b45f006da019d2baa8b7fcae17851a8090a00cbb0f3b",
+	"dirty": [],
+	"ok": true,
+	"pid": 7756,
+	"redo": true,
+	"save_error": 0,
+	"scene": "res://game/main.tscn",
+	"seq": 2,
+	"undo": true,
+	"versions": [
+		1,
+		2
+	]
+}

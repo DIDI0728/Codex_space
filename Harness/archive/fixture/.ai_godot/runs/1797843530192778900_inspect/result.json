@@ -1,0 +1,57 @@
+{
+  "operation": "inspect",
+  "timestamp": "2026-12-21T08:58:50.584588+00:00",
+  "command": [
+    ".\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe",
+    "--path",
+    ".\\Harness\\archive\\fixture",
+    "--headless",
+    "--script",
+    "res://tools/ai_godot/native/bridge.gd",
+    "--",
+    ".\\Harness\\archive\\fixture\\.ai_godot\\runs\\1797843530192778900_inspect\\request.json"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "error_markers": 0,
+  "log": ".\\Harness\\archive\\fixture\\.ai_godot\\runs\\1797843530192778900_inspect\\engine.log",
+  "status": "PASS",
+  "native_report": {
+    "connection_count": 0,
+    "dependencies": [
+      "res://assets/generated_frames.tres"
+    ],
+    "godot_version": "4.8-stable (official)",
+    "nodes": [
+      {
+        "path": ".",
+        "properties": [],
+        "type": "CharacterBody2D"
+      },
+      {
+        "path": "./AnimatedSprite2D",
+        "properties": [
+          "sprite_frames",
+          "animation"
+        ],
+        "type": "AnimatedSprite2D"
+      },
+      {
+        "path": "./CollisionShape2D",
+        "properties": [
+          "shape"
+        ],
+        "type": "CollisionShape2D"
+      },
+      {
+        "path": "./Camera2D",
+        "properties": [],
+        "type": "Camera2D"
+      }
+    ],
+    "note": "Serialized scene state only; inherited/instantiated children not expanded; no runtime claims.",
+    "operation": "inspect",
+    "scene": "res://qa/GeneratedPlayer.tscn",
+    "status": "PASS"
+  }
+}

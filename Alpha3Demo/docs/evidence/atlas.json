@@ -1,0 +1,38 @@
+{
+	"animations": [
+		{
+			"fps": 5.0,
+			"frames": 6,
+			"loop": true,
+			"name": "idle",
+			"regions_verified": 6
+		},
+		{
+			"fps": 12.0,
+			"frames": 6,
+			"loop": true,
+			"name": "run",
+			"regions_verified": 6
+		},
+		{
+			"fps": 9.0,
+			"frames": 6,
+			"loop": false,
+			"name": "rise",
+			"regions_verified": 6
+		},
+		{
+			"fps": 8.0,
+			"frames": 6,
+			"loop": true,
+			"name": "fall",
+			"regions_verified": 6
+		}
+	],
+	"godot_version": "4.8-stable (official)",
+	"note": "Native resource saved/reloaded; not animation quality acceptance.",
+	"operation": "sprite_build",
+	"resource": "res://art/fox.tres",
+	"status": "PASS",
+	"visual_playback": "NOT RUN"
+}

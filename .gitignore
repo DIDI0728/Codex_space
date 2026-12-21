@@ -1,0 +1,16 @@
+.godot/
+.ai_godot/
+__pycache__/
+*.py[cod]
+*.exe
+*.exe/
+*.pck
+Resource/
+Alpha2Evidence/api/
+.github-sync/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+export_credentials.cfg

@@ -1,0 +1,76 @@
+{
+	"assertions_executed": 5,
+	"godot_version": "4.8-stable (official)",
+	"note": "Isolated scene test; not equivalent to production entry, target device or human playtest. Unexecuted steps after failure are not passed.",
+	"operation": "play_test",
+	"scene": "res://demo.tscn",
+	"status": "PASS",
+	"steps": [
+		{
+			"actual": 70.0,
+			"expected": 70.0,
+			"node": "Player",
+			"op": "approx",
+			"property": "position",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"status": "PASS",
+			"type": "action"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": 132.0,
+			"expected": 100.0,
+			"node": "Player",
+			"op": "gt",
+			"property": "position",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": 229.997497558594,
+			"expected": 231.0,
+			"node": "Player",
+			"op": "lte",
+			"property": "position",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"actual": 229.997497558594,
+			"expected": 220.0,
+			"node": "Player",
+			"op": "gte",
+			"property": "position",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"status": "PASS",
+			"type": "action"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": 0.0,
+			"expected": 0.0,
+			"node": "Player",
+			"op": "approx",
+			"property": "velocity",
+			"status": "PASS",
+			"type": "assert"
+		}
+	],
+	"visual_review": "NOT RUN"
+}

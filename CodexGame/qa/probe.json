@@ -1,0 +1,365 @@
+{
+  "scene": "res://game/main.tscn",
+  "steps": [
+    {
+      "type": "wait",
+      "frames": 5
+    },
+    {
+      "type": "assert",
+      "node": "Fox/Sprite",
+      "property": "animation",
+      "op": "eq",
+      "value": "idle",
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "start"
+    },
+    {
+      "type": "action",
+      "name": "right",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 8
+    },
+    {
+      "type": "assert",
+      "node": "Fox/Sprite",
+      "property": "animation",
+      "op": "eq",
+      "value": "run",
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox/Sprite",
+      "property": "frame",
+      "op": "gt",
+      "value": 0,
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "run"
+    },
+    {
+      "type": "wait",
+      "frames": 14
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "collected",
+      "op": "eq",
+      "value": 1,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Sparks/Fire0",
+      "property": "visible",
+      "op": "eq",
+      "value": false,
+      "tolerance": 0.5
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 7
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": false
+    },
+    {
+      "type": "assert",
+      "node": "Fox/Sprite",
+      "property": "animation",
+      "op": "eq",
+      "value": "rise",
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "rise"
+    },
+    {
+      "type": "wait",
+      "frames": 15
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "y",
+      "op": "lt",
+      "value": 160,
+      "tolerance": 0.5
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 4
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": false
+    },
+    {
+      "type": "assert",
+      "node": "Fox/Sprite",
+      "property": "animation",
+      "op": "eq",
+      "value": "fall",
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "velocity",
+      "component": "y",
+      "op": "gt",
+      "value": 0,
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "fall"
+    },
+    {
+      "type": "wait",
+      "frames": 10
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "y",
+      "op": "approx",
+      "value": 178,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "collected",
+      "op": "eq",
+      "value": 2,
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "land"
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 4
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 34
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "y",
+      "op": "approx",
+      "value": 143,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "x",
+      "op": "gt",
+      "value": 272,
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "touch"
+    },
+    {
+      "type": "wait",
+      "frames": 2
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "x",
+      "op": "gt",
+      "value": 272,
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "next"
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "collected",
+      "op": "eq",
+      "value": 3,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Gate/Light",
+      "property": "visible",
+      "op": "eq",
+      "value": true,
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "open"
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 3
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 54
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "won",
+      "op": "eq",
+      "value": true,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "locked",
+      "op": "eq",
+      "value": true,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "HUD/Win",
+      "property": "visible",
+      "op": "eq",
+      "value": true,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "y",
+      "op": "approx",
+      "value": 185,
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "win"
+    },
+    {
+      "type": "action",
+      "name": "right",
+      "pressed": false
+    },
+    {
+      "type": "action",
+      "name": "restart",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 2
+    },
+    {
+      "type": "action",
+      "name": "restart",
+      "pressed": false
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "won",
+      "op": "eq",
+      "value": false,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "collected",
+      "op": "eq",
+      "value": 0,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "x",
+      "op": "approx",
+      "value": 36,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Sparks/Fire0",
+      "property": "visible",
+      "op": "eq",
+      "value": true,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "HUD/Win",
+      "property": "visible",
+      "op": "eq",
+      "value": false,
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "restart"
+    }
+  ]
+}

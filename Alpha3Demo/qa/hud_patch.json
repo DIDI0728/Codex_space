@@ -1,0 +1,8 @@
+{
+  "scene": "res://game/main.tscn",
+  "parent": "HUD",
+  "instance": "res://game/pause.tscn",
+  "name": "Pause",
+  "label": "HUD/Controls",
+  "text": "A D  移动     空格  跳跃     Esc  暂停     R  重来"
+}

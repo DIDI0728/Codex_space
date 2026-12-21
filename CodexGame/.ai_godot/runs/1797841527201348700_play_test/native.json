@@ -1,0 +1,127 @@
+{
+	"assertions_executed": 6,
+	"godot_version": "4.8-stable (official)",
+	"note": "Isolated scene test; not equivalent to production entry, target device or human playtest. Unexecuted steps after failure are not passed.",
+	"operation": "play_test",
+	"scene": "res://game/main.tscn",
+	"status": "PASS",
+	"steps": [
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": 71.0,
+			"expected": 40.0,
+			"node": "Fox",
+			"op": "gt",
+			"property": "position",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"actual": 170.090698242188,
+			"expected": 210.0,
+			"node": "Fox",
+			"op": "lt",
+			"property": "position",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"actual": "rise",
+			"expected": "rise",
+			"node": "Fox/Sprite",
+			"op": "eq",
+			"property": "animation",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"file": ".\\CodexGame\\.ai_godot\\runs\\1797841527201348700_play_test/keyjump.png",
+			"status": "PASS",
+			"type": "screenshot",
+			"visual_review": "NOT RUN"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"actual": true,
+			"expected": true,
+			"node": "Fox/Sprite",
+			"op": "eq",
+			"property": "flip_h",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"actual": 36.0,
+			"expected": 36.0,
+			"node": "Fox",
+			"op": "approx",
+			"property": "position",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"actual": "idle",
+			"expected": "idle",
+			"node": "Fox/Sprite",
+			"op": "eq",
+			"property": "animation",
+			"status": "PASS",
+			"type": "assert"
+		}
+	],
+	"visual_review": "NOT RUN"
+}

@@ -1,0 +1,283 @@
+{
+  "1797841352665242900_play_test": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 13,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {
+      "fall.png": "0f1496d71c084764b4d6c089f921c776c710f8404843ea01394b29063d8a2681",
+      "land.png": "53e42c7be470ae4cb7c88313b9747a3e85853f5c0f5f19f9281bad0c412d3696",
+      "rise.png": "239369db05885719ee437a9f916e261d87e8769368f21a5cdf6efdd91fb10996",
+      "run.png": "ccaab743e8377ae901d8bff5a707d5f44caa58aceef7db84338f63374a93fbaa",
+      "start.png": "2d1faabd5c0ce61d9bf32d188c723cf0ee434f6afe8656baff7f7267d526c519"
+    },
+    "failure": {
+      "actual": 2,
+      "expected": 3.0,
+      "node": ".",
+      "op": "eq",
+      "property": "collected",
+      "status": "FAIL",
+      "type": "assert"
+    },
+    "fixed": true
+  },
+  "1797841377545145500_play_test": {
+    "status": "PASS",
+    "exit_code": 0,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 25,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {
+      "fall.png": "c9e01aac6db5c7773e88c54b695ed1d101cd22ce78da34cd91aaa15c557b4a6d",
+      "land.png": "8a59787dfef052c527b6d969917cbe898576822d4d6aad182aef99e8a0ee880e",
+      "next.png": "2c5ac895f053a7aa836543fc65f89c028cd622350df7d7541ddfc7ccde4d22a8",
+      "open.png": "7fb8d7545db34393339c5ba5135569d0ccb46a3625cdda41cb1d6f8cc5653176",
+      "restart.png": "dae412832beacfe35970891fbdcfc9c38b2b7cfb2be481a780bfdcb597ca68d4",
+      "rise.png": "29095ff9a84571482a9b3f08bf9280d5bf28ffc30fd20113c54d9935284d0cb7",
+      "run.png": "8c969fe2c0e747a6cb6052604f8b16288b8f2151ad9c2968204fa667b78e0e32",
+      "start.png": "8ea86cb3e43f1840f32cf819d61fd3f5a8e6dca5d1e34907a0c2ad8cdbc07e3a",
+      "touch.png": "906684e294a1fc31c69586fc6e261d1614c2d42bb78ac9115138f6fde13e3224",
+      "win.png": "bbd7969ec918df0fd8ff860e1cd5432c5b104098aa18a15b67093c72924783ec"
+    },
+    "fixed": true
+  },
+  "1797841417927934400_play_test": {
+    "status": "PASS",
+    "exit_code": 0,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 10,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {
+      "edge.png": "942457f8e5687e00fff5444ea0d94328f85a912a9b2ebbe5819ab6bf020de5a9",
+      "pit.png": "63409be4ee724176108f74a690ba37994027cf846f39082c7e3e8d96b4cfbfce",
+      "respawn.png": "fc807a96ef8ccfdb0364dbc9adcd918a20054b4495a73787232ab248187f32fb",
+      "revisit.png": "601e7f5f049456e6fc34a9332caa76f1c00f2d35803a63d565a6a93b8a7019c3"
+    },
+    "fixed": true
+  },
+  "1797841421750846400_play_test": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 2,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {},
+    "failure": {
+      "actual": 2,
+      "expected": 1.0,
+      "node": ".",
+      "op": "eq",
+      "property": "collected",
+      "status": "FAIL",
+      "type": "assert"
+    },
+    "fixed": true
+  },
+  "1797841442868077200_play_test": {
+    "status": "PASS",
+    "exit_code": 0,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 8,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {
+      "locked.png": "b2ae8b85388df8c5ab0f2464903fb60db2a41a6636b59e0c9dfef2d1b0309f54",
+      "over.png": "7f714d912a8f823645144d78b1444ab91f8d7287ecbf5f36792ff0c19c4d5854",
+      "return.png": "3cbf3df76797c2c8b87f78b2c46e15070ff0cf2318355c7bd635e1c30e284403",
+      "skipped.png": "c61bdecbc12dd3f731e066564881c326b639978166373868957439af826da4ea"
+    },
+    "fixed": true
+  },
+  "1797841488314554500_play_test": {
+    "status": "PASS",
+    "exit_code": 0,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 25,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {
+      "fall.png": "cfff84e345daedfa2f03e3530bcbe0319d7695442a03364b6a003757579c912f",
+      "land.png": "47c03fbf06bdb3ed0fca5a5ae31593af8c4757a6f23b4ad774821b59afb5f2fb",
+      "open.png": "130a37ed785f99bace2392bed1964298ab6613ff13e11a96198b2691096b234e",
+      "restart.png": "2aae1b4af4460aee5aa7cf2d7d0e1fd0c6c2f7825dda5bffcea1532b8443495d",
+      "rise.png": "cae26729eb0c8e1e8919e6a475c7819f0e58b7614df545c3dc931589ad5a5312",
+      "run.png": "ad62d1a448ebfd751b858a7068bae84c99a92e7f5ebaf426fb29baea7f5461a5",
+      "start.png": "e2231156169ec5dcb6ad8d60bba05d2e3110afacfb3b9bf5acb98d4a8de639ea",
+      "win.png": "ebeec7ec3fb93bae5ff1430f66ae8160700de7f6ef5f08773d927cb094e45318"
+    },
+    "size": [
+      480,
+      270
+    ],
+    "fixed": true
+  },
+  "1797841492679910200_play_test": {
+    "status": "PASS",
+    "exit_code": 0,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 11,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {
+      "edge.png": "1d033c457fb45d7f8319d3ee511e45231905a540c0047bfa766766398baff285",
+      "pit.png": "c8fe9483643864300b54bdad874ecd7efd4202138741795b76a56ee120a4589b",
+      "respawn.png": "df5c3707e3e7e8a5d795e92995d48b05583b793bc01516b33faa33f8269a053d",
+      "revisit.png": "02c4b68dd6f4da08fa54b130226ff2e64e1358210b9623debe64cf8de54b905d"
+    },
+    "size": [
+      480,
+      270
+    ],
+    "fixed": true
+  },
+  "1797841496335890200_play_test": {
+    "status": "PASS",
+    "exit_code": 0,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 11,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {
+      "locked.png": "3d36fa0917f6f4464cf1757ac37e34a0f8d942d0d22352c62eade36a11bcf0a2",
+      "over.png": "aa46d58894af940c38c86342e689bf5e926cf234816b3e70f0cbd786f3c8b06e",
+      "return.png": "6679f136f7cc896c25899fcd2c48ee30e48a943115c5ebfcb41a81d2cc009928",
+      "rightedge.png": "438dccbd8421443ab61d2ac5630742de8de67702dd34be6572697aae256fb23a",
+      "skipped.png": "db3b2976a365eaf8bc76723a29bc93a055737741d77a06cc50fc6d721f5cf0b9"
+    },
+    "size": [
+      480,
+      270
+    ],
+    "fixed": true
+  },
+  "1797841502124369000_play_test": {
+    "status": "PASS",
+    "exit_code": 0,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 6,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {
+      "keyjump.png": "dfc591551caf0624dc546181e37d1eb0704f12239c5876b9c4938f51a1101276"
+    },
+    "size": [
+      480,
+      270
+    ],
+    "fixed": true
+  },
+  "1797841527201348700_play_test": {
+    "status": "PASS",
+    "exit_code": 0,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 6,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {
+      "keyjump.png": "179c7b77f8c3f75e285379090a2d9c0c2b944f46bfb86c305af96d9069f2f6dd"
+    },
+    "size": [
+      480,
+      270
+    ],
+    "fixed": false
+  },
+  "1797842185170118500_play_test": {
+    "status": "PASS",
+    "exit_code": 0,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 25,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {
+      "fall.png": "7a54c5b7c75ea601e9729a94d8361a246b258298f0d4ed796d44c2949f72ed0a",
+      "land.png": "ce1d749d9d32f5508209be181a775b84e2a026682f7d148351e0401bf75e2ebb",
+      "open.png": "3c47904c1b49e847129dab1b3d4b15e30271114b89edee9044387a33e8ea1f6d",
+      "restart.png": "6feff5c9db28b044157f2a2e382733411b8cae7cf01e0bb04d92134a72c121bb",
+      "rise.png": "8376076ab0ecb4babdcdec5af9d45c9b428ac1eaa1f5e8e9eafc459c866db1c0",
+      "run.png": "9b1f264c6983088756246e9f0179ea7105c3e8b5411d7126c184daf9151bd7c0",
+      "start.png": "be11595fa7dd7ba8fa2f53b74b619d57967e95ef3ca0f71df0ba329978e44c8a",
+      "win.png": "fc6e9840ba561aa346e7bf4c493e1ce730be235999c046f7de094850209be5c2"
+    },
+    "size": [
+      1440,
+      810
+    ],
+    "fixed": true
+  },
+  "1797842189832129500_play_test": {
+    "status": "PASS",
+    "exit_code": 0,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 11,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {
+      "edge.png": "e861fdd57149936be27eb45fad2957e3c47ed68010fbadf407640f65ffacec8e",
+      "pit.png": "eb948d33f6908e6afea7178202f12de1b3a0c9c89ac91b7972ba62f922f1e30e",
+      "respawn.png": "164097fc7a31de3b1e0001082469ba9b7235a1ed4bc706796f0ead3faf5aba21",
+      "revisit.png": "8b61046eeedd0e59c3034cfcde9265a69de62e7c63f3081c0bee06fc3661b343"
+    },
+    "size": [
+      1440,
+      810
+    ],
+    "fixed": true
+  },
+  "1797840917376945600_play_test": {
+    "status": "PASS",
+    "exit_code": 0,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 5,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {},
+    "fixed": false
+  },
+  "1797840920580125300_play_test": {
+    "status": "PASS",
+    "exit_code": 0,
+    "error_markers": 0,
+    "timeout": false,
+    "assertions": 2,
+    "nodes": 0,
+    "signals": null,
+    "regions": 0,
+    "screens": {
+      "ui_clicked.png": "51bbfe2be770898a6aae1b6a6811d60e9b39980525c6ac344bb681f2672dbd60"
+    },
+    "fixed": false
+  }
+}

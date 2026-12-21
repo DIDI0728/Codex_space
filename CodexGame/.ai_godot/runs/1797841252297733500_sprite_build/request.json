@@ -1,0 +1,68 @@
+{
+  "image": "res://art/fox.png",
+  "output": "res://art/fox.tres",
+  "rows": 4,
+  "cols": 6,
+  "animations": [
+    {
+      "name": "idle",
+      "fps": 5.0,
+      "loop": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "run",
+      "fps": 12.0,
+      "loop": true,
+      "frames": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "name": "rise",
+      "fps": 9.0,
+      "loop": false,
+      "frames": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "name": "fall",
+      "fps": 8.0,
+      "loop": true,
+      "frames": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  ],
+  "cell_width": 32,
+  "cell_height": 32,
+  "source_sha256": "b605b7ddabfd8da9c9383e95a2c4783e927d16a729f2dc18e0480aa1d2e1a6ef",
+  "review_status": "REVIEWED",
+  "operation": "sprite_build",
+  "report": ".\\CodexGame\\.ai_godot\\runs\\1797841252297733500_sprite_build\\native.json",
+  "artifact_dir": ".\\CodexGame\\.ai_godot\\runs\\1797841252297733500_sprite_build",
+  "engine_version": "4.8.stable.official.6b1d9928d"
+}

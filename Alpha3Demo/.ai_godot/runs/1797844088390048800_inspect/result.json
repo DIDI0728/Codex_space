@@ -1,0 +1,87 @@
+{
+  "operation": "inspect",
+  "timestamp": "2026-12-21T09:08:08.738828+00:00",
+  "command": [
+    ".\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe",
+    "--path",
+    ".\\Alpha3Demo",
+    "--headless",
+    "--script",
+    "res://tools/ai_godot/native/bridge.gd",
+    "--",
+    ".\\Alpha3Demo\\.ai_godot\\runs\\1797844088390048800_inspect\\request.json"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "error_markers": 0,
+  "log": ".\\Alpha3Demo\\.ai_godot\\runs\\1797844088390048800_inspect\\engine.log",
+  "status": "PASS",
+  "native_report": {
+    "connection_count": 1,
+    "dependencies": [
+      "res://game/pause.gd"
+    ],
+    "godot_version": "4.8-stable (official)",
+    "nodes": [
+      {
+        "path": ".",
+        "properties": [
+          "process_mode",
+          "visible",
+          "anchors_preset",
+          "anchor_top",
+          "offset_top",
+          "anchor_right",
+          "anchor_bottom",
+          "grow_horizontal",
+          "grow_vertical",
+          "theme",
+          "script"
+        ],
+        "type": "CenterContainer"
+      },
+      {
+        "path": "./Card",
+        "properties": [
+          "custom_minimum_size",
+          "layout_mode"
+        ],
+        "type": "PanelContainer"
+      },
+      {
+        "path": "./Card/Rows",
+        "properties": [
+          "layout_mode",
+          "alignment",
+          "theme_override_constants/separation"
+        ],
+        "type": "HBoxContainer"
+      },
+      {
+        "path": "./Card/Rows/Heading",
+        "properties": [
+          "layout_mode",
+          "theme_override_font_sizes/font_size",
+          "vertical_alignment",
+          "text",
+          "horizontal_alignment"
+        ],
+        "type": "Label"
+      },
+      {
+        "path": "./Card/Rows/Resume",
+        "properties": [
+          "unique_name_in_owner",
+          "custom_minimum_size",
+          "layout_mode",
+          "text"
+        ],
+        "type": "Button"
+      }
+    ],
+    "note": "Serialized scene state only; inherited/instantiated children not expanded; no runtime claims.",
+    "operation": "inspect",
+    "scene": "res://game/pause.tscn",
+    "status": "PASS"
+  }
+}

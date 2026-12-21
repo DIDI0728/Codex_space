@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "scope": [
+    "res://project.godot",
+    "res://game/fox.gd",
+    "res://game/fox.tscn",
+    "res://game/main.tscn",
+    "res://game/main.gd",
+    "res://art/fox.tres"
+  ],
+  "missing_candidates": [],
+  "unsupported": [],
+  "limitations": "Literal reference scan only; can include comments, dynamic paths and generated references. Not syntax, runtime or unused-resource proof."
+}

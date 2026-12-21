@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://assets/generated_frames.tres" id="1_xixed"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_flbi5"]
+
+[node name="Player" type="CharacterBody2D" unique_id=419657656]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=873691286]
+sprite_frames = ExtResource("1_xixed")
+animation = &"walk"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1188531272]
+shape = SubResource("RectangleShape2D_flbi5")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=791638424]

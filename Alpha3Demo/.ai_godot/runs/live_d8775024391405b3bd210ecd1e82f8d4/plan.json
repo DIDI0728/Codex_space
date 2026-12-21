@@ -1,0 +1,10 @@
+{
+  "scene": "res://game/main.tscn",
+  "parent": "HUD",
+  "instance": "res://game/pause.tscn",
+  "name": "Pause",
+  "label": "HUD/Controls",
+  "text": "A D  移动     空格  跳跃     Esc  暂停     R  重来",
+  "before": "14e003b5750bba8458c6eec6081942ca7f7d9383dbff80daf03439f41b5cc4ea",
+  "source": "4c0eba33fbe1ac861e69e020d6e047954f7d96272fcc47bde6075b1476f2ed86"
+}

@@ -1,0 +1,383 @@
+{
+  "operation": "inspect",
+  "timestamp": "2026-12-21T08:22:17.596188+00:00",
+  "command": [
+    ".\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe",
+    "--path",
+    ".\\CodexGame",
+    "--headless",
+    "--script",
+    "res://tools/ai_godot/native/bridge.gd",
+    "--",
+    ".\\CodexGame\\.ai_godot\\runs\\1797841337184691500_inspect\\request.json"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "error_markers": 0,
+  "log": ".\\CodexGame\\.ai_godot\\runs\\1797841337184691500_inspect\\engine.log",
+  "status": "PASS",
+  "native_report": {
+    "connection_count": 0,
+    "dependencies": [
+      "res://game/main.gd",
+      "res://game/fox.tscn",
+      "res://art/valley.png",
+      "res://art/gate.png",
+      "res://art/glow.png",
+      "res://art/spark.png",
+      "res://art/bank120.png",
+      "res://art/bank83.png",
+      "res://art/bank72.png",
+      "res://art/bank98.png"
+    ],
+    "godot_version": "4.8-stable (official)",
+    "nodes": [
+      {
+        "path": ".",
+        "properties": [
+          "script"
+        ],
+        "type": "Node2D"
+      },
+      {
+        "path": "./Valley",
+        "properties": [
+          "texture",
+          "centered"
+        ],
+        "type": "Sprite2D"
+      },
+      {
+        "path": "./Leaves",
+        "properties": [
+          "position",
+          "amount",
+          "lifetime",
+          "preprocess",
+          "emission_shape",
+          "emission_rect_extents",
+          "direction",
+          "spread",
+          "gravity",
+          "initial_velocity_min",
+          "initial_velocity_max",
+          "angular_velocity_min",
+          "angular_velocity_max",
+          "scale_amount_min",
+          "scale_amount_max",
+          "color"
+        ],
+        "type": "CPUParticles2D"
+      },
+      {
+        "path": "./Banks",
+        "properties": [],
+        "type": "StaticBody2D"
+      },
+      {
+        "path": "./Banks/Bank0",
+        "properties": [
+          "position",
+          "texture",
+          "centered"
+        ],
+        "type": "Sprite2D"
+      },
+      {
+        "path": "./Banks/Floor0",
+        "properties": [
+          "position",
+          "shape"
+        ],
+        "type": "CollisionShape2D"
+      },
+      {
+        "path": "./Banks/Bank1",
+        "properties": [
+          "position",
+          "texture",
+          "centered"
+        ],
+        "type": "Sprite2D"
+      },
+      {
+        "path": "./Banks/Floor1",
+        "properties": [
+          "position",
+          "shape"
+        ],
+        "type": "CollisionShape2D"
+      },
+      {
+        "path": "./Banks/Bank2",
+        "properties": [
+          "position",
+          "texture",
+          "centered"
+        ],
+        "type": "Sprite2D"
+      },
+      {
+        "path": "./Banks/Floor2",
+        "properties": [
+          "position",
+          "shape"
+        ],
+        "type": "CollisionShape2D"
+      },
+      {
+        "path": "./Banks/Bank3",
+        "properties": [
+          "position",
+          "texture",
+          "centered"
+        ],
+        "type": "Sprite2D"
+      },
+      {
+        "path": "./Banks/Floor3",
+        "properties": [
+          "position",
+          "shape"
+        ],
+        "type": "CollisionShape2D"
+      },
+      {
+        "path": "./Banks/Edge0",
+        "properties": [
+          "position",
+          "shape"
+        ],
+        "type": "CollisionShape2D"
+      },
+      {
+        "path": "./Banks/Edge1",
+        "properties": [
+          "position",
+          "shape"
+        ],
+        "type": "CollisionShape2D"
+      },
+      {
+        "path": "./Gate",
+        "properties": [
+          "position",
+          "collision_layer"
+        ],
+        "type": "Area2D"
+      },
+      {
+        "path": "./Gate/Art",
+        "properties": [
+          "position",
+          "texture"
+        ],
+        "type": "Sprite2D"
+      },
+      {
+        "path": "./Gate/Light",
+        "properties": [
+          "visible",
+          "position",
+          "texture",
+          "scale"
+        ],
+        "type": "Sprite2D"
+      },
+      {
+        "path": "./Gate/Door",
+        "properties": [
+          "position",
+          "shape"
+        ],
+        "type": "CollisionShape2D"
+      },
+      {
+        "path": "./Sparks",
+        "properties": [],
+        "type": "Node2D"
+      },
+      {
+        "path": "./Sparks/Fire0",
+        "properties": [
+          "position",
+          "collision_layer"
+        ],
+        "type": "Area2D"
+      },
+      {
+        "path": "./Sparks/Fire0/Icon",
+        "properties": [
+          "texture"
+        ],
+        "type": "Sprite2D"
+      },
+      {
+        "path": "./Sparks/Fire0/Hit",
+        "properties": [
+          "shape"
+        ],
+        "type": "CollisionShape2D"
+      },
+      {
+        "path": "./Sparks/Fire1",
+        "properties": [
+          "position",
+          "collision_layer"
+        ],
+        "type": "Area2D"
+      },
+      {
+        "path": "./Sparks/Fire1/Icon",
+        "properties": [
+          "texture"
+        ],
+        "type": "Sprite2D"
+      },
+      {
+        "path": "./Sparks/Fire1/Hit",
+        "properties": [
+          "shape"
+        ],
+        "type": "CollisionShape2D"
+      },
+      {
+        "path": "./Sparks/Fire2",
+        "properties": [
+          "position",
+          "collision_layer"
+        ],
+        "type": "Area2D"
+      },
+      {
+        "path": "./Sparks/Fire2/Icon",
+        "properties": [
+          "texture"
+        ],
+        "type": "Sprite2D"
+      },
+      {
+        "path": "./Sparks/Fire2/Hit",
+        "properties": [
+          "shape"
+        ],
+        "type": "CollisionShape2D"
+      },
+      {
+        "path": "./Fox",
+        "properties": [
+          "position"
+        ],
+        "type": ""
+      },
+      {
+        "path": "./HUD",
+        "properties": [],
+        "type": "CanvasLayer"
+      },
+      {
+        "path": "./HUD/Icon",
+        "properties": [
+          "position",
+          "texture"
+        ],
+        "type": "Sprite2D"
+      },
+      {
+        "path": "./HUD/Count",
+        "properties": [
+          "offset_left",
+          "offset_top",
+          "offset_right",
+          "offset_bottom",
+          "theme_override_fonts/font",
+          "theme_override_font_sizes/font_size",
+          "theme_override_colors/font_color",
+          "theme_override_colors/font_outline_color",
+          "theme_override_constants/outline_size",
+          "text",
+          "horizontal_alignment",
+          "vertical_alignment"
+        ],
+        "type": "Label"
+      },
+      {
+        "path": "./HUD/Hint",
+        "properties": [
+          "offset_left",
+          "offset_top",
+          "offset_right",
+          "offset_bottom",
+          "theme_override_fonts/font",
+          "theme_override_font_sizes/font_size",
+          "theme_override_colors/font_color",
+          "theme_override_colors/font_outline_color",
+          "theme_override_constants/outline_size",
+          "text",
+          "horizontal_alignment",
+          "vertical_alignment"
+        ],
+        "type": "Label"
+      },
+      {
+        "path": "./HUD/Title",
+        "properties": [
+          "offset_left",
+          "offset_top",
+          "offset_right",
+          "offset_bottom",
+          "theme_override_fonts/font",
+          "theme_override_font_sizes/font_size",
+          "theme_override_colors/font_color",
+          "theme_override_colors/font_outline_color",
+          "theme_override_constants/outline_size",
+          "text",
+          "horizontal_alignment",
+          "vertical_alignment"
+        ],
+        "type": "Label"
+      },
+      {
+        "path": "./HUD/Controls",
+        "properties": [
+          "offset_left",
+          "offset_top",
+          "offset_right",
+          "offset_bottom",
+          "theme_override_fonts/font",
+          "theme_override_font_sizes/font_size",
+          "theme_override_colors/font_color",
+          "theme_override_colors/font_outline_color",
+          "theme_override_constants/outline_size",
+          "text",
+          "horizontal_alignment",
+          "vertical_alignment"
+        ],
+        "type": "Label"
+      },
+      {
+        "path": "./HUD/Win",
+        "properties": [
+          "offset_left",
+          "offset_top",
+          "offset_right",
+          "offset_bottom",
+          "theme_override_fonts/font",
+          "theme_override_font_sizes/font_size",
+          "theme_override_colors/font_color",
+          "theme_override_colors/font_outline_color",
+          "theme_override_constants/outline_size",
+          "text",
+          "horizontal_alignment",
+          "vertical_alignment",
+          "visible"
+        ],
+        "type": "Label"
+      }
+    ],
+    "note": "Serialized scene state only; inherited/instantiated children not expanded; no runtime claims.",
+    "operation": "inspect",
+    "scene": "res://game/main.tscn",
+    "status": "PASS"
+  }
+}

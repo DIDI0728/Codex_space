@@ -1,0 +1,124 @@
+{
+  "scene": "res://game/main.tscn",
+  "steps": [
+    {
+      "type": "wait",
+      "frames": 8
+    },
+    {
+      "type": "key",
+      "name": "D",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 13
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "x",
+      "op": "gt",
+      "value": 40,
+      "tolerance": 0.5
+    },
+    {
+      "type": "key",
+      "name": "D",
+      "pressed": false
+    },
+    {
+      "type": "key",
+      "name": "Space",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 8
+    },
+    {
+      "type": "key",
+      "name": "Space",
+      "pressed": false
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "y",
+      "op": "lt",
+      "value": 210,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox/Sprite",
+      "property": "animation",
+      "op": "eq",
+      "value": "rise",
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "keyjump"
+    },
+    {
+      "type": "wait",
+      "frames": 50
+    },
+    {
+      "type": "key",
+      "name": "A",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 7
+    },
+    {
+      "type": "key",
+      "name": "A",
+      "pressed": false
+    },
+    {
+      "type": "assert",
+      "node": "Fox/Sprite",
+      "property": "flip_h",
+      "op": "eq",
+      "value": true,
+      "tolerance": 0.5
+    },
+    {
+      "type": "key",
+      "name": "R",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 4
+    },
+    {
+      "type": "key",
+      "name": "R",
+      "pressed": false
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "x",
+      "op": "approx",
+      "value": 36,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox/Sprite",
+      "property": "animation",
+      "op": "eq",
+      "value": "idle",
+      "tolerance": 0.5
+    }
+  ]
+}

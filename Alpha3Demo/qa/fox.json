@@ -1,0 +1,50 @@
+{
+  "output": "res://game/fox.tscn",
+  "root": {
+    "type": "CharacterBody2D",
+    "name": "Fox",
+    "children": [
+      {
+        "type": "AnimatedSprite2D",
+        "name": "Sprite",
+        "properties": {
+          "sprite_frames": {
+            "type": "resource",
+            "value": "res://art/fox.tres"
+          },
+          "animation": {
+            "type": "StringName",
+            "value": "idle"
+          },
+          "position": {
+            "type": "Vector2",
+            "value": [
+              0,
+              -15
+            ]
+          }
+        }
+      },
+      {
+        "type": "CollisionShape2D",
+        "name": "Shape",
+        "properties": {
+          "position": {
+            "type": "Vector2",
+            "value": [
+              0,
+              -12
+            ]
+          },
+          "shape": {
+            "type": "RectangleShape2D",
+            "value": [
+              14,
+              24
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

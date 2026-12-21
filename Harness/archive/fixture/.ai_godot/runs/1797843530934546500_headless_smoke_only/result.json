@@ -1,0 +1,18 @@
+{
+  "operation": "headless_smoke_only",
+  "timestamp": "2026-12-21T08:58:52.142580+00:00",
+  "command": [
+    ".\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe",
+    "--path",
+    ".\\Harness\\archive\\fixture",
+    "--headless",
+    "--quit-after",
+    "120",
+    "res://demo.tscn"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "error_markers": 0,
+  "log": ".\\Harness\\archive\\fixture\\.ai_godot\\runs\\1797843530934546500_headless_smoke_only\\engine.log",
+  "status": "PASS"
+}

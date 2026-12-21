@@ -1,0 +1,74 @@
+ERROR: Failed to open log file for writing: user://logs/godot.log
+   at: rotate_file (core/io/logger.cpp:164)
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+ERROR: Could not create editor data directory: <user>/AppData/Roaming/Godot
+   at: EditorPaths (editor/file_system/editor_paths.cpp:211)
+ERROR: Could not create editor config directory: <user>/AppData/Roaming/Godot
+   at: EditorPaths (editor/file_system/editor_paths.cpp:226)
+
+Loading docs...
+Loading docs from: ../Alpha2Evidence/api/modules/gdscript/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/interactive_music/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/mp3/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/vorbis/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/csg/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/enet/doc_classes
+Loading docs from: ../Alpha2Evidence/api/platform/android/doc_classes
+Loading docs from: ../Alpha2Evidence/api/platform/ios/doc_classes
+Loading docs from: ../Alpha2Evidence/api/platform/linuxbsd/doc_classes
+Loading docs from: ../Alpha2Evidence/api/platform/macos/doc_classes
+Loading docs from: ../Alpha2Evidence/api/platform/visionos/doc_classes
+Loading docs from: ../Alpha2Evidence/api/platform/web/doc_classes
+Loading docs from: ../Alpha2Evidence/api/platform/windows/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/gltf/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/fbx/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/noise/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/gridmap/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/mobile_vr/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/multiplayer/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/ogg/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/openxr/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/text_server_adv/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/tilemap/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/upnp/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/theora/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/visual_shader/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/webrtc/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/websocket/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/webxr/doc_classes
+Loading docs from: ../Alpha2Evidence/api/modules/zip/doc_classes
+Loading classes from: ../Alpha2Evidence/api/doc/classes
+Merging docs...
+Erasing old docs at: ../Alpha2Evidence/api/modules/gdscript/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/interactive_music/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/mp3/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/vorbis/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/csg/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/enet/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/platform/android/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/platform/ios/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/platform/linuxbsd/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/platform/macos/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/platform/visionos/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/platform/web/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/platform/windows/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/gltf/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/fbx/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/noise/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/gridmap/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/mobile_vr/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/multiplayer/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/ogg/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/openxr/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/text_server_adv/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/tilemap/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/upnp/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/theora/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/visual_shader/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/webrtc/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/websocket/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/webxr/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/modules/zip/doc_classes
+Erasing old docs at: ../Alpha2Evidence/api/doc/classes
+Generating new docs...
+Deleting docs cache...

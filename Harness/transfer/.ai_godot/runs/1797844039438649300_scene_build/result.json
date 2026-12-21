@@ -1,0 +1,28 @@
+{
+  "operation": "scene_build",
+  "timestamp": "2026-12-21T09:07:19.930574+00:00",
+  "command": [
+    ".\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe",
+    "--path",
+    ".\\Harness\\transfer",
+    "--headless",
+    "--script",
+    "res://tools/ai_godot/native/bridge.gd",
+    "--",
+    ".\\Harness\\transfer\\.ai_godot\\runs\\1797844039438649300_scene_build\\request.json"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "error_markers": 0,
+  "log": ".\\Harness\\transfer\\.ai_godot\\runs\\1797844039438649300_scene_build\\engine.log",
+  "status": "PASS",
+  "native_report": {
+    "godot_version": "4.8-stable (official)",
+    "note": "Only new static scene skeleton; scripts/signals are configured separately.",
+    "operation": "scene_build",
+    "runtime": "NOT RUN",
+    "saved_node_count": 1,
+    "scene": "res://badge.tscn",
+    "status": "PASS"
+  }
+}

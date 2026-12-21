@@ -1,0 +1,187 @@
+{
+  "scene": "res://game/main.tscn",
+  "steps": [
+    {
+      "type": "wait",
+      "frames": 4
+    },
+    {
+      "type": "action",
+      "name": "left",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 24
+    },
+    {
+      "type": "assert",
+      "node": "Fox/Sprite",
+      "property": "flip_h",
+      "op": "eq",
+      "value": true,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "velocity",
+      "component": "x",
+      "op": "approx",
+      "value": 0,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "x",
+      "op": "approx",
+      "value": 16,
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "edge"
+    },
+    {
+      "type": "action",
+      "name": "left",
+      "pressed": false
+    },
+    {
+      "type": "action",
+      "name": "restart",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 2
+    },
+    {
+      "type": "action",
+      "name": "restart",
+      "pressed": false
+    },
+    {
+      "type": "action",
+      "name": "right",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 44
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "x",
+      "op": "lte",
+      "value": 148,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "y",
+      "op": "gt",
+      "value": 213,
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "pit"
+    },
+    {
+      "type": "action",
+      "name": "right",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 24
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "falls",
+      "op": "eq",
+      "value": 1,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "collected",
+      "op": "eq",
+      "value": 1,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "x",
+      "op": "approx",
+      "value": 36,
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "respawn"
+    },
+    {
+      "type": "action",
+      "name": "right",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 23
+    },
+    {
+      "type": "action",
+      "name": "right",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 3
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "collected",
+      "op": "eq",
+      "value": 1,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Sparks/Fire0",
+      "property": "visible",
+      "op": "eq",
+      "value": false,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox/Sprite",
+      "property": "animation",
+      "op": "eq",
+      "value": "idle",
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "revisit"
+    }
+  ],
+  "graphical": true,
+  "operation": "play_test",
+  "report": ".\\CodexGame\\.ai_godot\\runs\\1797842189832129500_play_test\\native.json",
+  "artifact_dir": ".\\CodexGame\\.ai_godot\\runs\\1797842189832129500_play_test",
+  "engine_version": "4.8.stable.official.6b1d9928d"
+}

@@ -1,0 +1,375 @@
+{
+	"dirty": [],
+	"hash": "88b603ca765815c18ce9b45f006da019d2baa8b7fcae17851a8090a00cbb0f3b",
+	"nodes": {
+		".": {
+			"owner": "",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "res://game/main.tscn",
+			"type": "Node2D"
+		},
+		"Banks": {
+			"owner": ".",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "",
+			"type": "StaticBody2D"
+		},
+		"Banks/Bank0": {
+			"owner": ".",
+			"position": [
+				0.0,
+				203.0
+			],
+			"source": "",
+			"type": "Sprite2D"
+		},
+		"Banks/Bank1": {
+			"owner": ".",
+			"position": [
+				155.0,
+				168.0
+			],
+			"source": "",
+			"type": "Sprite2D"
+		},
+		"Banks/Bank2": {
+			"owner": ".",
+			"position": [
+				272.0,
+				133.0
+			],
+			"source": "",
+			"type": "Sprite2D"
+		},
+		"Banks/Bank3": {
+			"owner": ".",
+			"position": [
+				382.0,
+				175.0
+			],
+			"source": "",
+			"type": "Sprite2D"
+		},
+		"Banks/Edge0": {
+			"owner": ".",
+			"position": [
+				-1.0,
+				130.0
+			],
+			"source": "",
+			"type": "CollisionShape2D"
+		},
+		"Banks/Edge1": {
+			"owner": ".",
+			"position": [
+				481.0,
+				130.0
+			],
+			"source": "",
+			"type": "CollisionShape2D"
+		},
+		"Banks/Floor0": {
+			"owner": ".",
+			"position": [
+				60.0,
+				229.0
+			],
+			"source": "",
+			"type": "CollisionShape2D"
+		},
+		"Banks/Floor1": {
+			"owner": ".",
+			"position": [
+				196.5,
+				194.0
+			],
+			"source": "",
+			"type": "CollisionShape2D"
+		},
+		"Banks/Floor2": {
+			"owner": ".",
+			"position": [
+				308.0,
+				159.0
+			],
+			"source": "",
+			"type": "CollisionShape2D"
+		},
+		"Banks/Floor3": {
+			"owner": ".",
+			"position": [
+				431.0,
+				201.0
+			],
+			"source": "",
+			"type": "CollisionShape2D"
+		},
+		"Fox": {
+			"owner": ".",
+			"position": [
+				36.0,
+				213.0
+			],
+			"source": "res://game/fox.tscn",
+			"type": "CharacterBody2D"
+		},
+		"Fox/Shape": {
+			"owner": "Fox",
+			"position": [
+				0.0,
+				-12.0
+			],
+			"source": "",
+			"type": "CollisionShape2D"
+		},
+		"Fox/Sprite": {
+			"animations": [
+				"fall",
+				"idle",
+				"rise",
+				"run"
+			],
+			"frames": "res://art/fox.tres",
+			"owner": "Fox",
+			"position": [
+				0.0,
+				-15.0
+			],
+			"source": "",
+			"type": "AnimatedSprite2D"
+		},
+		"Gate": {
+			"owner": ".",
+			"position": [
+				433.0,
+				185.0
+			],
+			"source": "",
+			"type": "Area2D"
+		},
+		"Gate/Art": {
+			"owner": ".",
+			"position": [
+				0.0,
+				-40.0
+			],
+			"source": "",
+			"type": "Sprite2D"
+		},
+		"Gate/Door": {
+			"owner": ".",
+			"position": [
+				0.0,
+				-19.0
+			],
+			"source": "",
+			"type": "CollisionShape2D"
+		},
+		"Gate/Light": {
+			"owner": ".",
+			"position": [
+				0.0,
+				-22.0
+			],
+			"source": "",
+			"type": "Sprite2D"
+		},
+		"HUD": {
+			"owner": ".",
+			"source": "",
+			"type": "CanvasLayer"
+		},
+		"HUD/Controls": {
+			"owner": ".",
+			"source": "",
+			"text": "A D  移动     空格  跳跃     Esc  暂停     R  重来",
+			"type": "Label"
+		},
+		"HUD/Count": {
+			"owner": ".",
+			"source": "",
+			"text": "火种   0 / 3",
+			"type": "Label"
+		},
+		"HUD/Hint": {
+			"owner": ".",
+			"source": "",
+			"text": "收集火种，点亮鸟居",
+			"type": "Label"
+		},
+		"HUD/Icon": {
+			"owner": ".",
+			"position": [
+				17.0,
+				17.0
+			],
+			"source": "",
+			"type": "Sprite2D"
+		},
+		"HUD/Pause": {
+			"owner": ".",
+			"source": "res://game/pause.tscn",
+			"theme": "res://game/pause.tscn::theme",
+			"type": "CenterContainer"
+		},
+		"HUD/Pause/Card": {
+			"owner": "HUD/Pause",
+			"source": "",
+			"type": "PanelContainer"
+		},
+		"HUD/Pause/Card/Rows": {
+			"owner": "HUD/Pause",
+			"source": "",
+			"type": "VBoxContainer"
+		},
+		"HUD/Pause/Card/Rows/Heading": {
+			"owner": "HUD/Pause",
+			"source": "",
+			"text": "已暂停",
+			"type": "Label"
+		},
+		"HUD/Pause/Card/Rows/Resume": {
+			"owner": "HUD/Pause",
+			"pressed": [
+				"_resume"
+			],
+			"source": "",
+			"text": "继续    Esc",
+			"type": "Button"
+		},
+		"HUD/Title": {
+			"owner": ".",
+			"source": "",
+			"text": "渡  火",
+			"type": "Label"
+		},
+		"HUD/Win": {
+			"owner": ".",
+			"source": "",
+			"text": "三火归渡  ·  R 再来",
+			"type": "Label"
+		},
+		"Leaves": {
+			"owner": ".",
+			"position": [
+				275.0,
+				-10.0
+			],
+			"source": "",
+			"type": "CPUParticles2D"
+		},
+		"Sparks": {
+			"owner": ".",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "",
+			"type": "Node2D"
+		},
+		"Sparks/Fire0": {
+			"owner": ".",
+			"position": [
+				92.0,
+				190.0
+			],
+			"source": "",
+			"type": "Area2D"
+		},
+		"Sparks/Fire0/Hit": {
+			"owner": ".",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "",
+			"type": "CollisionShape2D"
+		},
+		"Sparks/Fire0/Icon": {
+			"owner": ".",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "",
+			"type": "Sprite2D"
+		},
+		"Sparks/Fire1": {
+			"owner": ".",
+			"position": [
+				196.0,
+				155.0
+			],
+			"source": "",
+			"type": "Area2D"
+		},
+		"Sparks/Fire1/Hit": {
+			"owner": ".",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "",
+			"type": "CollisionShape2D"
+		},
+		"Sparks/Fire1/Icon": {
+			"owner": ".",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "",
+			"type": "Sprite2D"
+		},
+		"Sparks/Fire2": {
+			"owner": ".",
+			"position": [
+				309.0,
+				120.0
+			],
+			"source": "",
+			"type": "Area2D"
+		},
+		"Sparks/Fire2/Hit": {
+			"owner": ".",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "",
+			"type": "CollisionShape2D"
+		},
+		"Sparks/Fire2/Icon": {
+			"owner": ".",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "",
+			"type": "Sprite2D"
+		},
+		"Valley": {
+			"owner": ".",
+			"position": [
+				0.0,
+				0.0
+			],
+			"source": "",
+			"type": "Sprite2D"
+		}
+	},
+	"ok": true,
+	"pid": 32208,
+	"project": "Ember Ferry Alpha3",
+	"protocol": 1,
+	"renderer": "Windows",
+	"scene": "res://game/main.tscn",
+	"seq": 0,
+	"version": "4.8-stable (official)"
+}

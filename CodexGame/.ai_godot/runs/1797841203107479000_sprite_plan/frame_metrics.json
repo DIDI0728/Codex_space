@@ -1,0 +1,410 @@
+[
+  {
+    "index": 0,
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      31
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "04e88c0244f95f11668c6fd0bfc0addf54f6d3333365b36cf8963e5d48e4ad94"
+  },
+  {
+    "index": 1,
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      31
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "1e29540401e862f913ab47601dcab788456ee4c8ac7021396afd6b553fca1e59"
+  },
+  {
+    "index": 2,
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      4,
+      27,
+      31
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "e9c0ab1ad6a270206d1d47a28ab8b3e225f7fde965ed8d788765baf552cd0a98"
+  },
+  {
+    "index": 3,
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      4,
+      27,
+      31
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "7d19446fbaeaff66a05837831d955e2a389ed0ada5e08a3b4a07b65c85276616"
+  },
+  {
+    "index": 4,
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      4,
+      27,
+      31
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "49c108047c266881eee573161d83e91cf302282aa2541484e25736fccd3aab60"
+  },
+  {
+    "index": 5,
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      31
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "5a82856b137d509f0c61ae662f694f967d40aa3c3a25b4a57f43b7af83173cee"
+  },
+  {
+    "index": 6,
+    "region": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      31
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "36b69a6a1a9e98be3e51b6a30f7c8b0765ae7d8fb0a6cd630dd2fe3f5486757c"
+  },
+  {
+    "index": 7,
+    "region": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      4,
+      27,
+      31
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "da0e0ee36869fb692fbc3df3c930136ddc87c589806232b50e861487ad385685"
+  },
+  {
+    "index": 8,
+    "region": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      31
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "e9875b66ab90a3f5efc43444b79bc3cdeb172de700092a3708095b9eb83748a9"
+  },
+  {
+    "index": 9,
+    "region": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      31
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "dcea7edacc35b998b0c172ef7ab0b84b5e1a342a22aad487713ee86cd4b37613"
+  },
+  {
+    "index": 10,
+    "region": [
+      128,
+      32,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      4,
+      27,
+      31
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "35eb71fa14b2c04aae155ead4d28ab703d7ad3d9f0b1400d327be5970476d52c"
+  },
+  {
+    "index": 11,
+    "region": [
+      160,
+      32,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      31
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "ebe476688260f3ce832e1262622ecdf702e3939c472194a4aebb7cf02ce0d5b1"
+  },
+  {
+    "index": 12,
+    "region": [
+      0,
+      64,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      30
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "3c48edc43a7b2449f27e9c52692a0f441a5d37908f045e8cc4fd155f374bc34d"
+  },
+  {
+    "index": 13,
+    "region": [
+      32,
+      64,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      4,
+      27,
+      30
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "774655c19c3d2ab48396b3098e963881f622931ac2800a251afbe84b4b774a0c"
+  },
+  {
+    "index": 14,
+    "region": [
+      64,
+      64,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      30
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "ffa448038c5831a319e9e08f51b46b39ee049801d109bfe9140fc496120a1347"
+  },
+  {
+    "index": 15,
+    "region": [
+      96,
+      64,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      30
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "c0daff5c220e4248bc499e270be22b5882d673d6f659b3b752aae1e306adc4ec"
+  },
+  {
+    "index": 16,
+    "region": [
+      128,
+      64,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      4,
+      27,
+      30
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "54af6f8461f27539cfcd9d952fa1ae93685d185f50693405e1971092af1d8c13"
+  },
+  {
+    "index": 17,
+    "region": [
+      160,
+      64,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      30
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "c0daff5c220e4248bc499e270be22b5882d673d6f659b3b752aae1e306adc4ec"
+  },
+  {
+    "index": 18,
+    "region": [
+      0,
+      96,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      30
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "7a0ef4ee89f931bc439f9e81824386ba146780187b5a9d98772b733470353ccc"
+  },
+  {
+    "index": 19,
+    "region": [
+      32,
+      96,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      4,
+      27,
+      30
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "59698162af1c4bc7a038d604bbe217d360a1b2d29cb669b0d510bcb921c8bb80"
+  },
+  {
+    "index": 20,
+    "region": [
+      64,
+      96,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      30
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "53e419fd72099912f8bd18abc2cdd4eb29ae8d8897d9cd18a9f1e4b028e2b21a"
+  },
+  {
+    "index": 21,
+    "region": [
+      96,
+      96,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      30
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "8f4881127fc6233f6658d911999043353bab0b29ba0883ab99a848f80c09462c"
+  },
+  {
+    "index": 22,
+    "region": [
+      128,
+      96,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      4,
+      27,
+      30
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "29aec1e9f3c1983ba9268778710c8d9015f31ebc15e9d426011049b3c75cc9a2"
+  },
+  {
+    "index": 23,
+    "region": [
+      160,
+      96,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      1,
+      5,
+      27,
+      30
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "8f4881127fc6233f6658d911999043353bab0b29ba0883ab99a848f80c09462c"
+  }
+]

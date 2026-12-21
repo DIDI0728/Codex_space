@@ -1,0 +1,35 @@
+{
+  "scene": "res://demo.tscn",
+  "steps": [
+    {
+      "type": "assert",
+      "node": "UI/Status",
+      "property": "text",
+      "value": "Ready"
+    },
+    {
+      "type": "click",
+      "x": 385,
+      "y": 142
+    },
+    {
+      "type": "wait",
+      "frames": 3
+    },
+    {
+      "type": "assert",
+      "node": "UI/Status",
+      "property": "text",
+      "value": "Clicked"
+    },
+    {
+      "type": "screenshot",
+      "name": "ui_clicked"
+    }
+  ],
+  "graphical": true,
+  "operation": "play_test",
+  "report": ".\\Harness\\transfer\\.ai_godot\\runs\\1797844068712560600_play_test\\native.json",
+  "artifact_dir": ".\\Harness\\transfer\\.ai_godot\\runs\\1797844068712560600_play_test",
+  "engine_version": "4.8.stable.official.6b1d9928d"
+}

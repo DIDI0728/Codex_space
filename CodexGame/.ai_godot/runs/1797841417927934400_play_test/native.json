@@ -1,0 +1,185 @@
+{
+	"assertions_executed": 10,
+	"godot_version": "4.8-stable (official)",
+	"note": "Isolated scene test; not equivalent to production entry, target device or human playtest. Unexecuted steps after failure are not passed.",
+	"operation": "play_test",
+	"scene": "res://game/main.tscn",
+	"status": "PASS",
+	"steps": [
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"status": "PASS",
+			"type": "action"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": true,
+			"expected": true,
+			"node": "Fox/Sprite",
+			"op": "eq",
+			"property": "flip_h",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"actual": 0.0,
+			"expected": 0.0,
+			"node": "Fox",
+			"op": "approx",
+			"property": "velocity",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"file": ".\\CodexGame\\.ai_godot\\runs\\1797841417927934400_play_test/edge.png",
+			"status": "PASS",
+			"type": "screenshot",
+			"visual_review": "NOT RUN"
+		},
+		{
+			"status": "PASS",
+			"type": "action"
+		},
+		{
+			"status": "PASS",
+			"type": "action"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"status": "PASS",
+			"type": "action"
+		},
+		{
+			"status": "PASS",
+			"type": "action"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": 141.0,
+			"expected": 148.0,
+			"node": "Fox",
+			"op": "lte",
+			"property": "position",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"actual": 216.582992553711,
+			"expected": 213.0,
+			"node": "Fox",
+			"op": "gt",
+			"property": "position",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"file": ".\\CodexGame\\.ai_godot\\runs\\1797841417927934400_play_test/pit.png",
+			"status": "PASS",
+			"type": "screenshot",
+			"visual_review": "NOT RUN"
+		},
+		{
+			"status": "PASS",
+			"type": "action"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": 1,
+			"expected": 1.0,
+			"node": ".",
+			"op": "eq",
+			"property": "falls",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"actual": 1,
+			"expected": 1.0,
+			"node": ".",
+			"op": "eq",
+			"property": "collected",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"actual": 36.0,
+			"expected": 36.0,
+			"node": "Fox",
+			"op": "approx",
+			"property": "position",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"file": ".\\CodexGame\\.ai_godot\\runs\\1797841417927934400_play_test/respawn.png",
+			"status": "PASS",
+			"type": "screenshot",
+			"visual_review": "NOT RUN"
+		},
+		{
+			"status": "PASS",
+			"type": "action"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"status": "PASS",
+			"type": "action"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": 1,
+			"expected": 1.0,
+			"node": ".",
+			"op": "eq",
+			"property": "collected",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"actual": false,
+			"expected": false,
+			"node": "Sparks/Fire0",
+			"op": "eq",
+			"property": "visible",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"actual": "idle",
+			"expected": "idle",
+			"node": "Fox/Sprite",
+			"op": "eq",
+			"property": "animation",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"file": ".\\CodexGame\\.ai_godot\\runs\\1797841417927934400_play_test/revisit.png",
+			"status": "PASS",
+			"type": "screenshot",
+			"visual_review": "NOT RUN"
+		}
+	],
+	"visual_review": "NOT RUN"
+}

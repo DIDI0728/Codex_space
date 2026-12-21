@@ -1,0 +1,25 @@
+{
+	"assertions_executed": 1,
+	"godot_version": "4.8-stable (official)",
+	"note": "Isolated scene test; not equivalent to production entry, target device or human playtest. Unexecuted steps after failure are not passed.",
+	"operation": "play_test",
+	"scene": "res://game/main.tscn",
+	"status": "FAIL",
+	"steps": [
+		{
+			"actual": 0,
+			"expected": 0.0,
+			"node": ".",
+			"op": "eq",
+			"property": "collected",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"reason": "Trace needs a live AnimatedSprite2D",
+			"status": "FAIL",
+			"type": "trace"
+		}
+	],
+	"visual_review": "NOT RUN"
+}

@@ -1,0 +1,15 @@
+{
+	"after": "8079db70ab8c70178044227dd68623fd0923ebeefe76dff141323ade140415f4",
+	"dirty": [],
+	"ok": true,
+	"pid": 44024,
+	"redo": true,
+	"save_error": 0,
+	"scene": "res://demo.tscn",
+	"seq": 2,
+	"undo": true,
+	"versions": [
+		1,
+		2
+	]
+}

@@ -1,0 +1,30 @@
+{
+  "scene": "res://demo.tscn",
+  "steps": [
+    {
+      "type": "assert",
+      "node": "UI/Status",
+      "property": "text",
+      "value": "Ready"
+    },
+    {
+      "type": "click",
+      "x": 385,
+      "y": 142
+    },
+    {
+      "type": "wait",
+      "frames": 3
+    },
+    {
+      "type": "assert",
+      "node": "UI/Status",
+      "property": "text",
+      "value": "Clicked"
+    },
+    {
+      "type": "screenshot",
+      "name": "ui_clicked"
+    }
+  ]
+}

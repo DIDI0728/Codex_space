@@ -1,0 +1,21 @@
+{
+  "output": "res://badge.tscn",
+  "root": {
+    "type": "Label",
+    "name": "Badge",
+    "properties": {
+      "position": {
+        "type": "Vector2",
+        "value": [
+          20,
+          245
+        ]
+      },
+      "text": "Move with arrow keys"
+    }
+  },
+  "operation": "scene_build",
+  "report": ".\\Harness\\transfer\\.ai_godot\\runs\\1797844039438649300_scene_build\\native.json",
+  "artifact_dir": ".\\Harness\\transfer\\.ai_godot\\runs\\1797844039438649300_scene_build",
+  "engine_version": "4.8.stable.official.6b1d9928d"
+}

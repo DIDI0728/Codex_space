@@ -1,0 +1,38 @@
+{
+	"connection_count": 0,
+	"dependencies": [
+		"res://art/fox.tres",
+		"res://game/fox.gd"
+	],
+	"godot_version": "4.8-stable (official)",
+	"nodes": [
+		{
+			"path": ".",
+			"properties": [
+				"script"
+			],
+			"type": "CharacterBody2D"
+		},
+		{
+			"path": "./Sprite",
+			"properties": [
+				"position",
+				"sprite_frames",
+				"animation"
+			],
+			"type": "AnimatedSprite2D"
+		},
+		{
+			"path": "./Shape",
+			"properties": [
+				"position",
+				"shape"
+			],
+			"type": "CollisionShape2D"
+		}
+	],
+	"note": "Serialized scene state only; inherited/instantiated children not expanded; no runtime claims.",
+	"operation": "inspect",
+	"scene": "res://game/fox.tscn",
+	"status": "PASS"
+}

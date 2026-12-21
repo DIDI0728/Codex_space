@@ -1,0 +1,660 @@
+{
+  "Godot_AI_Harness_V2.0_Alpha1.zip": {
+    "AGENTS.md": {
+      "original": "0ecf5f2d674aea0473f0cce1b2e7e6d0037dab1d087578a58b47acb7a3a17d90",
+      "current": "0ecf5f2d674aea0473f0cce1b2e7e6d0037dab1d087578a58b47acb7a3a17d90",
+      "snapshot": true
+    },
+    "README.md": {
+      "original": "1b412f21c5db6babeff7887f76ece48a196145b9b52b03a68299fe581bfdd841",
+      "current": "f1fc26e9381fcbac71c7c55647d7fe1cad24910ff325a03289cb6dcb51911891",
+      "snapshot": true
+    },
+    "docs/ai_harness/ROADMAP.md": {
+      "original": "6061416865ac6f3a3a51b72ae62cc412a0e9967e50b6a7f674226f1b373f2608",
+      "current": "e32a6fca05eba1ae81fd0518d4a111f149306208c30d8a3a7e3dc5b60bf750f9",
+      "snapshot": true
+    },
+    "docs/ai_harness/VALIDATION.md": {
+      "original": "2c65991c6cefdfbae892f2cc408296ffc77f66eb7791d24d3920c48cf7297918",
+      "current": "2c65991c6cefdfbae892f2cc408296ffc77f66eb7791d24d3920c48cf7297918",
+      "snapshot": true
+    },
+    "docs/ai_harness/WORKFLOW.md": {
+      "original": "77b8d1adab0fe5862396322341c8589c83529bd240192c59ac66852e05d7bfdf",
+      "current": "0c993049dbb39b8fbfea90f7df4ffde9336527da14d8cbd486f9d7b62e6b9ab1",
+      "snapshot": true
+    },
+    "docs/standards/GODOT_AI_STANDARD.md": {
+      "original": "bfa213b474033c90a3e58daa8722ce089661b970f7eeb32de04ed16bd5919a91",
+      "current": "7cf237b312d2b5a36c0d42220992cca4471a237dd49e5ec0a6707e2e78c4166c",
+      "snapshot": true
+    },
+    "docs/standards/templates/ADR.md": {
+      "original": "0220fd30667b9bbc32fad77f2f70fb00f330ffd7f4f59c1087590926dd88c667",
+      "current": "0220fd30667b9bbc32fad77f2f70fb00f330ffd7f4f59c1087590926dd88c667",
+      "snapshot": true
+    },
+    "docs/standards/templates/BALANCE_EXPERIMENT.md": {
+      "original": "13510793296389417f00b15e26404c3d052b278a407eaa49902655d980b504ff",
+      "current": "13510793296389417f00b15e26404c3d052b278a407eaa49902655d980b504ff",
+      "snapshot": true
+    },
+    "docs/standards/templates/BUG_REPORT.md": {
+      "original": "d5280ba1ccf7b739dd000ce961f1d52c240acd0f2982fb3d43e4171aae89a162",
+      "current": "d5280ba1ccf7b739dd000ce961f1d52c240acd0f2982fb3d43e4171aae89a162",
+      "snapshot": true
+    },
+    "docs/standards/templates/CONTENT_BATCH.md": {
+      "original": "310b5a3eda9329462d47ca070b9a4e9b43d43aed1807b337c01b35f91ff15a06",
+      "current": "310b5a3eda9329462d47ca070b9a4e9b43d43aed1807b337c01b35f91ff15a06",
+      "snapshot": true
+    },
+    "docs/standards/templates/CONTENT_VALIDATION.md": {
+      "original": "356b8b3e97eea5318accaa37f154d24131513d99cc4b620553adcbee3866a7b5",
+      "current": "356b8b3e97eea5318accaa37f154d24131513d99cc4b620553adcbee3866a7b5",
+      "snapshot": true
+    },
+    "docs/standards/templates/PROJECT_STATE.md": {
+      "original": "210fc7d9c25de24ebe93bf7959591a47794b0204f2456ce1a4416d344a512d9a",
+      "current": "210fc7d9c25de24ebe93bf7959591a47794b0204f2456ce1a4416d344a512d9a",
+      "snapshot": true
+    },
+    "docs/standards/templates/QUALITY_REVIEW.md": {
+      "original": "90bac2c801d2e8e1854ce3fe7c179bbee627c7d2cc751752cb419ea018cf0595",
+      "current": "90bac2c801d2e8e1854ce3fe7c179bbee627c7d2cc751752cb419ea018cf0595",
+      "snapshot": true
+    },
+    "docs/standards/templates/QUALITY_RULE.md": {
+      "original": "40563cbcebe3dfa9ae3cbdd04cbb3da66265ccf24b6dc4308b09ebb567c3b9db",
+      "current": "40563cbcebe3dfa9ae3cbdd04cbb3da66265ccf24b6dc4308b09ebb567c3b9db",
+      "snapshot": true
+    },
+    "docs/standards/templates/RELEASE_CHECKLIST.md": {
+      "original": "04836978a295b8d6aef2638f5e5006588d32511b88dada84dcdc0198f969e616",
+      "current": "04836978a295b8d6aef2638f5e5006588d32511b88dada84dcdc0198f969e616",
+      "snapshot": true
+    },
+    "docs/standards/templates/RELEASE_MANIFEST.md": {
+      "original": "cc9f3ea4df04da6c483a6d40523e6566d0f0f096cbd324254b42a69d2a0a4b0f",
+      "current": "cc9f3ea4df04da6c483a6d40523e6566d0f0f096cbd324254b42a69d2a0a4b0f",
+      "snapshot": true
+    },
+    "docs/standards/templates/SAVE_MIGRATION.md": {
+      "original": "e2b88c3dea022a1560a74f7ca521af51cba6f8ac86fc6cff3fa136735790f375",
+      "current": "e2b88c3dea022a1560a74f7ca521af51cba6f8ac86fc6cff3fa136735790f375",
+      "snapshot": true
+    },
+    "docs/standards/templates/TASK.md": {
+      "original": "fc9e980589a6af812ed1831125c1d76866392e0da227a87e61e9a5152011fe4d",
+      "current": "fc9e980589a6af812ed1831125c1d76866392e0da227a87e61e9a5152011fe4d",
+      "snapshot": true
+    },
+    "docs/standards/templates/THIRD_PARTY_REVIEW.md": {
+      "original": "53b769a6b484ef3e7f7952017855a32b1c2ec61794c104e8e9fe23504e725b18",
+      "current": "53b769a6b484ef3e7f7952017855a32b1c2ec61794c104e8e9fe23504e725b18",
+      "snapshot": true
+    },
+    "docs/standards/templates/TOOLCHAIN_CHECK.md": {
+      "original": "a7da532c4c66a2becacb9df76f1e5692587ca6a2a03083162669dfa3cb85f320",
+      "current": "a7da532c4c66a2becacb9df76f1e5692587ca6a2a03083162669dfa3cb85f320",
+      "snapshot": true
+    },
+    "tools/ai_godot/harness.py": {
+      "original": "05f01d161c1047dcf9bdb81ead961a9333bdef7163bfd8080790b4e421e9f0b0",
+      "current": "6ae669e8faada465180f01a6cf7172e221cac8f2c0c5d4ac2af7418e25d63745",
+      "snapshot": true
+    },
+    "tools/ai_godot/make_demo.py": {
+      "original": "4214941688bb7c7495012eca7250f18792ecc082652d981b12016d7f80a0e11f",
+      "current": "4214941688bb7c7495012eca7250f18792ecc082652d981b12016d7f80a0e11f",
+      "snapshot": true
+    },
+    "tools/ai_godot/native/bridge.gd": {
+      "original": "f1abaa1a16dc27d9ac9ce1305c6296c6f7f17b00b79b4de04275de556817b9be",
+      "current": "dcd2890c586f14f723977ac6c8ed907f60a0953bd9790a5d6f9c2c31e3a21f50",
+      "snapshot": true
+    },
+    "tools/ai_godot/requirements.txt": {
+      "original": "e67639540510dd949836605071224a4a6892369fe6531ce4da1231211eb0ae09",
+      "current": "e67639540510dd949836605071224a4a6892369fe6531ce4da1231211eb0ae09",
+      "snapshot": true
+    },
+    "tools/ai_godot/tests/test_harness.py": {
+      "original": "1f4e40eb59a23ff0bb9edf672c1efe5abed002584e3f9437703188e5518c14c4",
+      "current": "01d0a6bfdefb1354da0de312f7c6d84fb7ae004ba8bdabd35fc399b484be9dbd",
+      "snapshot": true
+    }
+  },
+  "Godot_AI_Standard_V1.8.zip": {
+    "AGENTS.md": {
+      "original": "2628efff5952a3688e13b2fcce531b62a2588c663adb5fb3bc40cd95a63d1dd1",
+      "current": "0ecf5f2d674aea0473f0cce1b2e7e6d0037dab1d087578a58b47acb7a3a17d90",
+      "snapshot": false
+    },
+    "docs/standards/GODOT_AI_STANDARD.md": {
+      "original": "bfa213b474033c90a3e58daa8722ce089661b970f7eeb32de04ed16bd5919a91",
+      "current": "7cf237b312d2b5a36c0d42220992cca4471a237dd49e5ec0a6707e2e78c4166c",
+      "snapshot": true
+    },
+    "docs/standards/templates/ADR.md": {
+      "original": "0220fd30667b9bbc32fad77f2f70fb00f330ffd7f4f59c1087590926dd88c667",
+      "current": "0220fd30667b9bbc32fad77f2f70fb00f330ffd7f4f59c1087590926dd88c667",
+      "snapshot": true
+    },
+    "docs/standards/templates/BALANCE_EXPERIMENT.md": {
+      "original": "13510793296389417f00b15e26404c3d052b278a407eaa49902655d980b504ff",
+      "current": "13510793296389417f00b15e26404c3d052b278a407eaa49902655d980b504ff",
+      "snapshot": true
+    },
+    "docs/standards/templates/BUG_REPORT.md": {
+      "original": "d5280ba1ccf7b739dd000ce961f1d52c240acd0f2982fb3d43e4171aae89a162",
+      "current": "d5280ba1ccf7b739dd000ce961f1d52c240acd0f2982fb3d43e4171aae89a162",
+      "snapshot": true
+    },
+    "docs/standards/templates/CONTENT_BATCH.md": {
+      "original": "310b5a3eda9329462d47ca070b9a4e9b43d43aed1807b337c01b35f91ff15a06",
+      "current": "310b5a3eda9329462d47ca070b9a4e9b43d43aed1807b337c01b35f91ff15a06",
+      "snapshot": true
+    },
+    "docs/standards/templates/CONTENT_VALIDATION.md": {
+      "original": "356b8b3e97eea5318accaa37f154d24131513d99cc4b620553adcbee3866a7b5",
+      "current": "356b8b3e97eea5318accaa37f154d24131513d99cc4b620553adcbee3866a7b5",
+      "snapshot": true
+    },
+    "docs/standards/templates/PROJECT_STATE.md": {
+      "original": "210fc7d9c25de24ebe93bf7959591a47794b0204f2456ce1a4416d344a512d9a",
+      "current": "210fc7d9c25de24ebe93bf7959591a47794b0204f2456ce1a4416d344a512d9a",
+      "snapshot": true
+    },
+    "docs/standards/templates/QUALITY_REVIEW.md": {
+      "original": "90bac2c801d2e8e1854ce3fe7c179bbee627c7d2cc751752cb419ea018cf0595",
+      "current": "90bac2c801d2e8e1854ce3fe7c179bbee627c7d2cc751752cb419ea018cf0595",
+      "snapshot": true
+    },
+    "docs/standards/templates/QUALITY_RULE.md": {
+      "original": "40563cbcebe3dfa9ae3cbdd04cbb3da66265ccf24b6dc4308b09ebb567c3b9db",
+      "current": "40563cbcebe3dfa9ae3cbdd04cbb3da66265ccf24b6dc4308b09ebb567c3b9db",
+      "snapshot": true
+    },
+    "docs/standards/templates/RELEASE_CHECKLIST.md": {
+      "original": "04836978a295b8d6aef2638f5e5006588d32511b88dada84dcdc0198f969e616",
+      "current": "04836978a295b8d6aef2638f5e5006588d32511b88dada84dcdc0198f969e616",
+      "snapshot": true
+    },
+    "docs/standards/templates/RELEASE_MANIFEST.md": {
+      "original": "cc9f3ea4df04da6c483a6d40523e6566d0f0f096cbd324254b42a69d2a0a4b0f",
+      "current": "cc9f3ea4df04da6c483a6d40523e6566d0f0f096cbd324254b42a69d2a0a4b0f",
+      "snapshot": true
+    },
+    "docs/standards/templates/SAVE_MIGRATION.md": {
+      "original": "e2b88c3dea022a1560a74f7ca521af51cba6f8ac86fc6cff3fa136735790f375",
+      "current": "e2b88c3dea022a1560a74f7ca521af51cba6f8ac86fc6cff3fa136735790f375",
+      "snapshot": true
+    },
+    "docs/standards/templates/TASK.md": {
+      "original": "fc9e980589a6af812ed1831125c1d76866392e0da227a87e61e9a5152011fe4d",
+      "current": "fc9e980589a6af812ed1831125c1d76866392e0da227a87e61e9a5152011fe4d",
+      "snapshot": true
+    },
+    "docs/standards/templates/THIRD_PARTY_REVIEW.md": {
+      "original": "53b769a6b484ef3e7f7952017855a32b1c2ec61794c104e8e9fe23504e725b18",
+      "current": "53b769a6b484ef3e7f7952017855a32b1c2ec61794c104e8e9fe23504e725b18",
+      "snapshot": true
+    },
+    "docs/standards/templates/TOOLCHAIN_CHECK.md": {
+      "original": "a7da532c4c66a2becacb9df76f1e5692587ca6a2a03083162669dfa3cb85f320",
+      "current": "a7da532c4c66a2becacb9df76f1e5692587ca6a2a03083162669dfa3cb85f320",
+      "snapshot": true
+    }
+  },
+  "baseline.csv": {
+    "README.md": {
+      "previous": "1b412f21c5db6babeff7887f76ece48a196145b9b52b03a68299fe581bfdd841",
+      "now": "f1fc26e9381fcbac71c7c55647d7fe1cad24910ff325a03289cb6dcb51911891",
+      "retained": true
+    },
+    "docs\\ai_harness\\ROADMAP.md": {
+      "previous": "6061416865ac6f3a3a51b72ae62cc412a0e9967e50b6a7f674226f1b373f2608",
+      "now": "e32a6fca05eba1ae81fd0518d4a111f149306208c30d8a3a7e3dc5b60bf750f9",
+      "retained": true
+    },
+    "docs\\ai_harness\\WORKFLOW.md": {
+      "previous": "77b8d1adab0fe5862396322341c8589c83529bd240192c59ac66852e05d7bfdf",
+      "now": "0c993049dbb39b8fbfea90f7df4ffde9336527da14d8cbd486f9d7b62e6b9ab1",
+      "retained": true
+    },
+    "docs\\standards\\GODOT_AI_STANDARD.md": {
+      "previous": "bfa213b474033c90a3e58daa8722ce089661b970f7eeb32de04ed16bd5919a91",
+      "now": "7cf237b312d2b5a36c0d42220992cca4471a237dd49e5ec0a6707e2e78c4166c",
+      "retained": true
+    },
+    "Resource\\FreeKnight_v1.zip": {
+      "previous": "133ffd63f05c2d0af6620c5c6a78c198e6c1209ca601a6a7ec35ea10f88b8a8b",
+      "now": null,
+      "retained": false
+    },
+    "tools\\ai_godot\\harness.py": {
+      "previous": "05f01d161c1047dcf9bdb81ead961a9333bdef7163bfd8080790b4e421e9f0b0",
+      "now": "6ae669e8faada465180f01a6cf7172e221cac8f2c0c5d4ac2af7418e25d63745",
+      "retained": true
+    },
+    "tools\\ai_godot\\native\\bridge.gd": {
+      "previous": "f1abaa1a16dc27d9ac9ce1305c6296c6f7f17b00b79b4de04275de556817b9be",
+      "now": "dcd2890c586f14f723977ac6c8ed907f60a0953bd9790a5d6f9c2c31e3a21f50",
+      "retained": true
+    },
+    "tools\\ai_godot\\tests\\test_harness.py": {
+      "previous": "1f4e40eb59a23ff0bb9edf672c1efe5abed002584e3f9437703188e5518c14c4",
+      "now": "01d0a6bfdefb1354da0de312f7c6d84fb7ae004ba8bdabd35fc399b484be9dbd",
+      "retained": true
+    }
+  },
+  "final.csv": {
+    "project.godot": {
+      "previous": "581c849f9420a3b6fce5c7bac2e1c3dd28fd421a8ea3b22bff3b31207be7b30a",
+      "now": "07de882746f41d4e1db778a76f68ddca90a5a42adfa0b93cd6096458570c28f2",
+      "retained": false
+    },
+    "docs\\PROJECT_STATE.md": {
+      "previous": "2ab05a22230274004d3276f7e41ad2475a2386ab5fc2cc0b11296988ac9aeaef",
+      "now": "b36265a1bfd5bb61af9d804150963f846bc6f92c81fa8aee1f975bc1fcbd7503",
+      "retained": false
+    },
+    "Resource\\FreeKnight_v1.zip": {
+      "previous": "133ffd63f05c2d0af6620c5c6a78c198e6c1209ca601a6a7ec35ea10f88b8a8b",
+      "now": null,
+      "retained": false
+    }
+  },
+  "extracted": 242,
+  "pairs": 120,
+  "game_delta": [
+    "project.godot"
+  ],
+  "runs": {
+    "CodexGame/.ai_godot/runs/1797841245075252900_import": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false
+    },
+    "CodexGame/.ai_godot/runs/1797841252297733500_sprite_build": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": null,
+      "nodes": 0,
+      "signals": null,
+      "regions": 24
+    },
+    "CodexGame/.ai_godot/runs/1797841253056869100_scene_build": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": null,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0
+    },
+    "CodexGame/.ai_godot/runs/1797841330332938200_import": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false
+    },
+    "CodexGame/.ai_godot/runs/1797841337184691500_inspect": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": null,
+      "nodes": 36,
+      "signals": 0,
+      "regions": 0
+    },
+    "CodexGame/.ai_godot/runs/1797841337868342900_inspect": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": null,
+      "nodes": 3,
+      "signals": 0,
+      "regions": 0
+    },
+    "CodexGame/.ai_godot/runs/1797841338496703300_headless_smoke_only": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false
+    },
+    "CodexGame/.ai_godot/runs/1797841352665242900_play_test": {
+      "status": "FAIL",
+      "exit_code": 1,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 13,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {
+        "fall.png": "0f1496d71c084764b4d6c089f921c776c710f8404843ea01394b29063d8a2681",
+        "land.png": "53e42c7be470ae4cb7c88313b9747a3e85853f5c0f5f19f9281bad0c412d3696",
+        "rise.png": "239369db05885719ee437a9f916e261d87e8769368f21a5cdf6efdd91fb10996",
+        "run.png": "ccaab743e8377ae901d8bff5a707d5f44caa58aceef7db84338f63374a93fbaa",
+        "start.png": "2d1faabd5c0ce61d9bf32d188c723cf0ee434f6afe8656baff7f7267d526c519"
+      },
+      "failure": {
+        "actual": 2,
+        "expected": 3.0,
+        "node": ".",
+        "op": "eq",
+        "property": "collected",
+        "status": "FAIL",
+        "type": "assert"
+      }
+    },
+    "CodexGame/.ai_godot/runs/1797841377545145500_play_test": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 25,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {
+        "fall.png": "c9e01aac6db5c7773e88c54b695ed1d101cd22ce78da34cd91aaa15c557b4a6d",
+        "land.png": "8a59787dfef052c527b6d969917cbe898576822d4d6aad182aef99e8a0ee880e",
+        "next.png": "2c5ac895f053a7aa836543fc65f89c028cd622350df7d7541ddfc7ccde4d22a8",
+        "open.png": "7fb8d7545db34393339c5ba5135569d0ccb46a3625cdda41cb1d6f8cc5653176",
+        "restart.png": "dae412832beacfe35970891fbdcfc9c38b2b7cfb2be481a780bfdcb597ca68d4",
+        "rise.png": "29095ff9a84571482a9b3f08bf9280d5bf28ffc30fd20113c54d9935284d0cb7",
+        "run.png": "8c969fe2c0e747a6cb6052604f8b16288b8f2151ad9c2968204fa667b78e0e32",
+        "start.png": "8ea86cb3e43f1840f32cf819d61fd3f5a8e6dca5d1e34907a0c2ad8cdbc07e3a",
+        "touch.png": "906684e294a1fc31c69586fc6e261d1614c2d42bb78ac9115138f6fde13e3224",
+        "win.png": "bbd7969ec918df0fd8ff860e1cd5432c5b104098aa18a15b67093c72924783ec"
+      }
+    },
+    "CodexGame/.ai_godot/runs/1797841417927934400_play_test": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 10,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {
+        "edge.png": "942457f8e5687e00fff5444ea0d94328f85a912a9b2ebbe5819ab6bf020de5a9",
+        "pit.png": "63409be4ee724176108f74a690ba37994027cf846f39082c7e3e8d96b4cfbfce",
+        "respawn.png": "fc807a96ef8ccfdb0364dbc9adcd918a20054b4495a73787232ab248187f32fb",
+        "revisit.png": "601e7f5f049456e6fc34a9332caa76f1c00f2d35803a63d565a6a93b8a7019c3"
+      }
+    },
+    "CodexGame/.ai_godot/runs/1797841421750846400_play_test": {
+      "status": "FAIL",
+      "exit_code": 1,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 2,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {},
+      "failure": {
+        "actual": 2,
+        "expected": 1.0,
+        "node": ".",
+        "op": "eq",
+        "property": "collected",
+        "status": "FAIL",
+        "type": "assert"
+      }
+    },
+    "CodexGame/.ai_godot/runs/1797841442868077200_play_test": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 8,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {
+        "locked.png": "b2ae8b85388df8c5ab0f2464903fb60db2a41a6636b59e0c9dfef2d1b0309f54",
+        "over.png": "7f714d912a8f823645144d78b1444ab91f8d7287ecbf5f36792ff0c19c4d5854",
+        "return.png": "3cbf3df76797c2c8b87f78b2c46e15070ff0cf2318355c7bd635e1c30e284403",
+        "skipped.png": "c61bdecbc12dd3f731e066564881c326b639978166373868957439af826da4ea"
+      }
+    },
+    "CodexGame/.ai_godot/runs/1797841488314554500_play_test": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 25,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {
+        "fall.png": "cfff84e345daedfa2f03e3530bcbe0319d7695442a03364b6a003757579c912f",
+        "land.png": "47c03fbf06bdb3ed0fca5a5ae31593af8c4757a6f23b4ad774821b59afb5f2fb",
+        "open.png": "130a37ed785f99bace2392bed1964298ab6613ff13e11a96198b2691096b234e",
+        "restart.png": "2aae1b4af4460aee5aa7cf2d7d0e1fd0c6c2f7825dda5bffcea1532b8443495d",
+        "rise.png": "cae26729eb0c8e1e8919e6a475c7819f0e58b7614df545c3dc931589ad5a5312",
+        "run.png": "ad62d1a448ebfd751b858a7068bae84c99a92e7f5ebaf426fb29baea7f5461a5",
+        "start.png": "e2231156169ec5dcb6ad8d60bba05d2e3110afacfb3b9bf5acb98d4a8de639ea",
+        "win.png": "ebeec7ec3fb93bae5ff1430f66ae8160700de7f6ef5f08773d927cb094e45318"
+      },
+      "size": [
+        480,
+        270
+      ]
+    },
+    "CodexGame/.ai_godot/runs/1797841492679910200_play_test": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 11,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {
+        "edge.png": "1d033c457fb45d7f8319d3ee511e45231905a540c0047bfa766766398baff285",
+        "pit.png": "c8fe9483643864300b54bdad874ecd7efd4202138741795b76a56ee120a4589b",
+        "respawn.png": "df5c3707e3e7e8a5d795e92995d48b05583b793bc01516b33faa33f8269a053d",
+        "revisit.png": "02c4b68dd6f4da08fa54b130226ff2e64e1358210b9623debe64cf8de54b905d"
+      },
+      "size": [
+        480,
+        270
+      ]
+    },
+    "CodexGame/.ai_godot/runs/1797841496335890200_play_test": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 11,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {
+        "locked.png": "3d36fa0917f6f4464cf1757ac37e34a0f8d942d0d22352c62eade36a11bcf0a2",
+        "over.png": "aa46d58894af940c38c86342e689bf5e926cf234816b3e70f0cbd786f3c8b06e",
+        "return.png": "6679f136f7cc896c25899fcd2c48ee30e48a943115c5ebfcb41a81d2cc009928",
+        "rightedge.png": "438dccbd8421443ab61d2ac5630742de8de67702dd34be6572697aae256fb23a",
+        "skipped.png": "db3b2976a365eaf8bc76723a29bc93a055737741d77a06cc50fc6d721f5cf0b9"
+      },
+      "size": [
+        480,
+        270
+      ]
+    },
+    "CodexGame/.ai_godot/runs/1797841502124369000_play_test": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 6,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {
+        "keyjump.png": "dfc591551caf0624dc546181e37d1eb0704f12239c5876b9c4938f51a1101276"
+      },
+      "size": [
+        480,
+        270
+      ]
+    },
+    "CodexGame/.ai_godot/runs/1797841525552572200_inspect": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": null,
+      "nodes": 36,
+      "signals": 1,
+      "regions": 0
+    },
+    "CodexGame/.ai_godot/runs/1797841527201348700_play_test": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 6,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {
+        "keyjump.png": "179c7b77f8c3f75e285379090a2d9c0c2b944f46bfb86c305af96d9069f2f6dd"
+      },
+      "size": [
+        480,
+        270
+      ]
+    },
+    "CodexGame/.ai_godot/runs/1797842185170118500_play_test": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 25,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {
+        "fall.png": "7a54c5b7c75ea601e9729a94d8361a246b258298f0d4ed796d44c2949f72ed0a",
+        "land.png": "ce1d749d9d32f5508209be181a775b84e2a026682f7d148351e0401bf75e2ebb",
+        "open.png": "3c47904c1b49e847129dab1b3d4b15e30271114b89edee9044387a33e8ea1f6d",
+        "restart.png": "6feff5c9db28b044157f2a2e382733411b8cae7cf01e0bb04d92134a72c121bb",
+        "rise.png": "8376076ab0ecb4babdcdec5af9d45c9b428ac1eaa1f5e8e9eafc459c866db1c0",
+        "run.png": "9b1f264c6983088756246e9f0179ea7105c3e8b5411d7126c184daf9151bd7c0",
+        "start.png": "be11595fa7dd7ba8fa2f53b74b619d57967e95ef3ca0f71df0ba329978e44c8a",
+        "win.png": "fc6e9840ba561aa346e7bf4c493e1ce730be235999c046f7de094850209be5c2"
+      },
+      "size": [
+        1440,
+        810
+      ]
+    },
+    "CodexGame/.ai_godot/runs/1797842189832129500_play_test": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 11,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {
+        "edge.png": "e861fdd57149936be27eb45fad2957e3c47ed68010fbadf407640f65ffacec8e",
+        "pit.png": "eb948d33f6908e6afea7178202f12de1b3a0c9c89ac91b7972ba62f922f1e30e",
+        "respawn.png": "164097fc7a31de3b1e0001082469ba9b7235a1ed4bc706796f0ead3faf5aba21",
+        "revisit.png": "8b61046eeedd0e59c3034cfcde9265a69de62e7c63f3081c0bee06fc3661b343"
+      },
+      "size": [
+        1440,
+        810
+      ]
+    },
+    "Alpha2Demo/.ai_godot/runs/1797840864423842900_import": {
+      "status": "FAIL",
+      "exit_code": 0,
+      "error_markers": 11,
+      "timeout": false
+    },
+    "Alpha2Demo/.ai_godot/runs/1797840894941696100_import": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false
+    },
+    "Alpha2Demo/.ai_godot/runs/1797840902066610100_sprite_build": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": null,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0
+    },
+    "Alpha2Demo/.ai_godot/runs/1797840914457693100_scene_build": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": null,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0
+    },
+    "Alpha2Demo/.ai_godot/runs/1797840915091984800_inspect": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": null,
+      "nodes": 4,
+      "signals": 0,
+      "regions": 0
+    },
+    "Alpha2Demo/.ai_godot/runs/1797840915932744700_headless_smoke_only": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false
+    },
+    "Alpha2Demo/.ai_godot/runs/1797840917376945600_play_test": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 5,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {}
+    },
+    "Alpha2Demo/.ai_godot/runs/1797840920580125300_play_test": {
+      "status": "PASS",
+      "exit_code": 0,
+      "error_markers": 0,
+      "timeout": false,
+      "assertions": 2,
+      "nodes": 0,
+      "signals": null,
+      "regions": 0,
+      "screens": {
+        "ui_clicked.png": "51bbfe2be770898a6aae1b6a6811d60e9b39980525c6ac344bb681f2672dbd60"
+      }
+    }
+  }
+}

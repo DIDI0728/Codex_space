@@ -1,0 +1,40 @@
+{
+  "output": "res://qa/GeneratedPlayer.tscn",
+  "root": {
+    "type": "CharacterBody2D",
+    "name": "Player",
+    "children": [
+      {
+        "type": "AnimatedSprite2D",
+        "name": "AnimatedSprite2D",
+        "properties": {
+          "sprite_frames": {
+            "type": "resource",
+            "value": "res://assets/generated_frames.tres"
+          },
+          "animation": {
+            "type": "StringName",
+            "value": "walk"
+          }
+        }
+      },
+      {
+        "type": "CollisionShape2D",
+        "name": "CollisionShape2D",
+        "properties": {
+          "shape": {
+            "type": "RectangleShape2D",
+            "value": [
+              20,
+              20
+            ]
+          }
+        }
+      },
+      {
+        "type": "Camera2D",
+        "name": "Camera2D"
+      }
+    ]
+  }
+}

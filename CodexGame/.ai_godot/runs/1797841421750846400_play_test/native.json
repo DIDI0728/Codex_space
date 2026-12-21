@@ -1,0 +1,57 @@
+{
+	"assertions_executed": 2,
+	"godot_version": "4.8-stable (official)",
+	"note": "Isolated scene test; not equivalent to production entry, target device or human playtest. Unexecuted steps after failure are not passed.",
+	"operation": "play_test",
+	"scene": "res://game/main.tscn",
+	"status": "FAIL",
+	"steps": [
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"status": "PASS",
+			"type": "action"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"status": "PASS",
+			"type": "action"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"status": "PASS",
+			"type": "action"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": 177.925277709961,
+			"expected": 178.0,
+			"node": "Fox",
+			"op": "approx",
+			"property": "position",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"actual": 2,
+			"expected": 1.0,
+			"node": ".",
+			"op": "eq",
+			"property": "collected",
+			"status": "FAIL",
+			"type": "assert"
+		}
+	],
+	"visual_review": "NOT RUN"
+}

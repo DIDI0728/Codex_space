@@ -1,0 +1,76 @@
+{
+ "cases": [
+  {
+   "case": "route",
+   "run": ".ai_godot/runs/1797841488314554500_play_test",
+   "fixed": true,
+   "checks": 25,
+   "screens": {
+    "fall.png": "cfff84e345daedfa2f03e3530bcbe0319d7695442a03364b6a003757579c912f",
+    "land.png": "47c03fbf06bdb3ed0fca5a5ae31593af8c4757a6f23b4ad774821b59afb5f2fb",
+    "open.png": "130a37ed785f99bace2392bed1964298ab6613ff13e11a96198b2691096b234e",
+    "restart.png": "2aae1b4af4460aee5aa7cf2d7d0e1fd0c6c2f7825dda5bffcea1532b8443495d",
+    "rise.png": "cae26729eb0c8e1e8919e6a475c7819f0e58b7614df545c3dc931589ad5a5312",
+    "run.png": "ad62d1a448ebfd751b858a7068bae84c99a92e7f5ebaf426fb29baea7f5461a5",
+    "start.png": "e2231156169ec5dcb6ad8d60bba05d2e3110afacfb3b9bf5acb98d4a8de639ea",
+    "win.png": "ebeec7ec3fb93bae5ff1430f66ae8160700de7f6ef5f08773d927cb094e45318"
+   },
+   "review": "AI viewed all listed PNGs"
+  },
+  {
+   "case": "edge",
+   "run": ".ai_godot/runs/1797841492679910200_play_test",
+   "fixed": true,
+   "checks": 11,
+   "screens": {
+    "edge.png": "1d033c457fb45d7f8319d3ee511e45231905a540c0047bfa766766398baff285",
+    "pit.png": "c8fe9483643864300b54bdad874ecd7efd4202138741795b76a56ee120a4589b",
+    "respawn.png": "df5c3707e3e7e8a5d795e92995d48b05583b793bc01516b33faa33f8269a053d",
+    "revisit.png": "02c4b68dd6f4da08fa54b130226ff2e64e1358210b9623debe64cf8de54b905d"
+   },
+   "review": "AI viewed all listed PNGs"
+  },
+  {
+   "case": "locked",
+   "run": ".ai_godot/runs/1797841496335890200_play_test",
+   "fixed": true,
+   "checks": 11,
+   "screens": {
+    "locked.png": "3d36fa0917f6f4464cf1757ac37e34a0f8d942d0d22352c62eade36a11bcf0a2",
+    "over.png": "aa46d58894af940c38c86342e689bf5e926cf234816b3e70f0cbd786f3c8b06e",
+    "return.png": "6679f136f7cc896c25899fcd2c48ee30e48a943115c5ebfcb41a81d2cc009928",
+    "rightedge.png": "438dccbd8421443ab61d2ac5630742de8de67702dd34be6572697aae256fb23a",
+    "skipped.png": "db3b2976a365eaf8bc76723a29bc93a055737741d77a06cc50fc6d721f5cf0b9"
+   },
+   "review": "AI viewed all listed PNGs"
+  },
+  {
+   "case": "keyboard",
+   "run": ".ai_godot/runs/1797841502124369000_play_test",
+   "fixed": true,
+   "checks": 6,
+   "screens": {
+    "keyjump.png": "dfc591551caf0624dc546181e37d1eb0704f12239c5876b9c4938f51a1101276"
+   },
+   "review": "AI viewed all listed PNGs"
+  },
+  {
+   "case": "keyboard",
+   "run": ".ai_godot/runs/1797841527201348700_play_test",
+   "fixed": false,
+   "checks": 6,
+   "screens": {
+    "keyjump.png": "179c7b77f8c3f75e285379090a2d9c0c2b944f46bfb86c305af96d9069f2f6dd"
+   },
+   "review": "AI viewed all listed PNGs"
+  }
+ ],
+ "game": {
+  "game\\fox.tscn": "c410f61eec4b9a90eb1a7db6302d9a90415296c3e0d9ed9dd493f82d0f9bd3ec",
+  "game\\main.tscn": "14e003b5750bba8458c6eec6081942ca7f7d9383dbff80daf03439f41b5cc4ea",
+  "game\\fox.gd": "ff8a19819167a8c348a0a6af9b98fb773eee810820f91737dccb31613752b482",
+  "game\\main.gd": "962741f0a9decbdc74480bf8466e9360546fa527a7bb94f3d4678df4b9e8d31e",
+  "project.godot": "581c849f9420a3b6fce5c7bac2e1c3dd28fd421a8ea3b22bff3b31207be7b30a",
+  "art\\fox.tres": "1e2f05031630fef71463be8bab097fd838ebf831dbae9f70048ccd1929f3ede3"
+ }
+}

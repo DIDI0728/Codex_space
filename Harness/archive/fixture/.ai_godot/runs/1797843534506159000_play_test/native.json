@@ -1,0 +1,43 @@
+{
+	"assertions_executed": 2,
+	"godot_version": "4.8-stable (official)",
+	"note": "Isolated scene test; not equivalent to production entry, target device or human playtest. Unexecuted steps after failure are not passed.",
+	"operation": "play_test",
+	"scene": "res://demo.tscn",
+	"status": "PASS",
+	"steps": [
+		{
+			"actual": "Ready",
+			"expected": "Ready",
+			"node": "UI/Status",
+			"op": "eq",
+			"property": "text",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"status": "PASS",
+			"type": "click"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": "Clicked",
+			"expected": "Clicked",
+			"node": "UI/Status",
+			"op": "eq",
+			"property": "text",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"file": ".\\Harness\\archive\\fixture\\.ai_godot\\runs\\1797843534506159000_play_test/ui_clicked.png",
+			"status": "PASS",
+			"type": "screenshot",
+			"visual_review": "NOT RUN"
+		}
+	],
+	"visual_review": "NOT RUN"
+}

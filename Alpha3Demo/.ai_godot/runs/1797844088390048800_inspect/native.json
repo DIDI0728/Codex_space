@@ -1,0 +1,68 @@
+{
+	"connection_count": 1,
+	"dependencies": [
+		"res://game/pause.gd"
+	],
+	"godot_version": "4.8-stable (official)",
+	"nodes": [
+		{
+			"path": ".",
+			"properties": [
+				"process_mode",
+				"visible",
+				"anchors_preset",
+				"anchor_top",
+				"offset_top",
+				"anchor_right",
+				"anchor_bottom",
+				"grow_horizontal",
+				"grow_vertical",
+				"theme",
+				"script"
+			],
+			"type": "CenterContainer"
+		},
+		{
+			"path": "./Card",
+			"properties": [
+				"custom_minimum_size",
+				"layout_mode"
+			],
+			"type": "PanelContainer"
+		},
+		{
+			"path": "./Card/Rows",
+			"properties": [
+				"layout_mode",
+				"alignment",
+				"theme_override_constants/separation"
+			],
+			"type": "HBoxContainer"
+		},
+		{
+			"path": "./Card/Rows/Heading",
+			"properties": [
+				"layout_mode",
+				"theme_override_font_sizes/font_size",
+				"vertical_alignment",
+				"text",
+				"horizontal_alignment"
+			],
+			"type": "Label"
+		},
+		{
+			"path": "./Card/Rows/Resume",
+			"properties": [
+				"unique_name_in_owner",
+				"custom_minimum_size",
+				"layout_mode",
+				"text"
+			],
+			"type": "Button"
+		}
+	],
+	"note": "Serialized scene state only; inherited/instantiated children not expanded; no runtime claims.",
+	"operation": "inspect",
+	"scene": "res://game/pause.tscn",
+	"status": "PASS"
+}

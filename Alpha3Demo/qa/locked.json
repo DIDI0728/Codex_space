@@ -1,0 +1,238 @@
+{
+  "scene": "res://game/main.tscn",
+  "steps": [
+    {
+      "type": "wait",
+      "frames": 4
+    },
+    {
+      "type": "action",
+      "name": "right",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 6
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 3
+    },
+    {
+      "type": "wait",
+      "frames": 11
+    },
+    {
+      "type": "screenshot",
+      "name": "over"
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 40
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "y",
+      "op": "approx",
+      "value": 178,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "collected",
+      "op": "eq",
+      "value": 1,
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "skipped"
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 3
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 38
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "collected",
+      "op": "eq",
+      "value": 2,
+      "tolerance": 0.5
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 3
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 46
+    },
+    {
+      "type": "action",
+      "name": "right",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 4
+    },
+    {
+      "type": "assert",
+      "node": ".",
+      "property": "won",
+      "op": "eq",
+      "value": false,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Gate/Light",
+      "property": "visible",
+      "op": "eq",
+      "value": false,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "HUD/Hint",
+      "property": "text",
+      "op": "eq",
+      "value": "还差 1 枚火种",
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "locked"
+    },
+    {
+      "type": "action",
+      "name": "right",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 24
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "x",
+      "op": "approx",
+      "value": 464,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "velocity",
+      "component": "x",
+      "op": "approx",
+      "value": 0,
+      "tolerance": 0.5
+    },
+    {
+      "type": "assert",
+      "node": "HUD/Hint",
+      "property": "text",
+      "op": "eq",
+      "value": "收集火种，点亮鸟居",
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "rightedge"
+    },
+    {
+      "type": "action",
+      "name": "right",
+      "pressed": false
+    },
+    {
+      "type": "action",
+      "name": "left",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 24
+    },
+    {
+      "type": "assert",
+      "node": "Fox/Sprite",
+      "property": "flip_h",
+      "op": "eq",
+      "value": true,
+      "tolerance": 0.5
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": true
+    },
+    {
+      "type": "wait",
+      "frames": 3
+    },
+    {
+      "type": "action",
+      "name": "jump",
+      "pressed": false
+    },
+    {
+      "type": "wait",
+      "frames": 36
+    },
+    {
+      "type": "assert",
+      "node": "Fox",
+      "property": "position",
+      "component": "y",
+      "op": "approx",
+      "value": 143,
+      "tolerance": 0.5
+    },
+    {
+      "type": "screenshot",
+      "name": "return"
+    }
+  ]
+}

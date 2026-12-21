@@ -1,0 +1,219 @@
+{
+  "timestamp": "2026-12-21T08:20:03.461668+00:00",
+  "directory": "res://art",
+  "assets": [
+    {
+      "id": "A00001",
+      "path": "res://art/bank120.png",
+      "sha256": "85f1247826f7a57ff3931ea5e17e03dbcee6ef88a38d0322a926630eb0535462",
+      "bytes": 2407,
+      "semantic_status": "UNREVIEWED",
+      "suggested_role": null,
+      "confidence": null,
+      "duplicate_of": null,
+      "width": 120,
+      "height": 80,
+      "format": "PNG",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_bbox": [
+        0,
+        5,
+        120,
+        80
+      ],
+      "frames": 1,
+      "decode_status": "PASS"
+    },
+    {
+      "id": "A00002",
+      "path": "res://art/bank72.png",
+      "sha256": "e3a67148da1b039d922545087da1e3cdf72126c1ccd383a0e7504ac2dbff8318",
+      "bytes": 1697,
+      "semantic_status": "UNREVIEWED",
+      "suggested_role": null,
+      "confidence": null,
+      "duplicate_of": null,
+      "width": 72,
+      "height": 80,
+      "format": "PNG",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_bbox": [
+        0,
+        5,
+        72,
+        67
+      ],
+      "frames": 1,
+      "decode_status": "PASS"
+    },
+    {
+      "id": "A00003",
+      "path": "res://art/bank83.png",
+      "sha256": "2e47954447f9bf1ddf45fcc99b2f3b44e9c831e9bea1106c9e4c7862115ea93e",
+      "bytes": 1840,
+      "semantic_status": "UNREVIEWED",
+      "suggested_role": null,
+      "confidence": null,
+      "duplicate_of": null,
+      "width": 83,
+      "height": 80,
+      "format": "PNG",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_bbox": [
+        0,
+        5,
+        83,
+        67
+      ],
+      "frames": 1,
+      "decode_status": "PASS"
+    },
+    {
+      "id": "A00004",
+      "path": "res://art/bank98.png",
+      "sha256": "cdcbb5e3ae918bcd3c2d314ada5a5f6b377e632a1663452c970470de20ccfabb",
+      "bytes": 1838,
+      "semantic_status": "UNREVIEWED",
+      "suggested_role": null,
+      "confidence": null,
+      "duplicate_of": null,
+      "width": 98,
+      "height": 80,
+      "format": "PNG",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_bbox": [
+        0,
+        5,
+        98,
+        80
+      ],
+      "frames": 1,
+      "decode_status": "PASS"
+    },
+    {
+      "id": "A00005",
+      "path": "res://art/fox.png",
+      "sha256": "b605b7ddabfd8da9c9383e95a2c4783e927d16a729f2dc18e0480aa1d2e1a6ef",
+      "bytes": 3145,
+      "semantic_status": "UNREVIEWED",
+      "suggested_role": null,
+      "confidence": null,
+      "duplicate_of": null,
+      "width": 192,
+      "height": 128,
+      "format": "PNG",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_bbox": [
+        1,
+        4,
+        187,
+        126
+      ],
+      "frames": 1,
+      "decode_status": "PASS"
+    },
+    {
+      "id": "A00006",
+      "path": "res://art/gate.png",
+      "sha256": "e85310d73ef8be343c5a85f8a2f1eefca1de6cdb624fb6bbbbe163fcf712c670",
+      "bytes": 751,
+      "semantic_status": "UNREVIEWED",
+      "suggested_role": null,
+      "confidence": null,
+      "duplicate_of": null,
+      "width": 64,
+      "height": 80,
+      "format": "PNG",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_bbox": [
+        0,
+        2,
+        64,
+        80
+      ],
+      "frames": 1,
+      "decode_status": "PASS"
+    },
+    {
+      "id": "A00007",
+      "path": "res://art/glow.png",
+      "sha256": "297d4d839a0651ea17c6b4f9498524ab11b5282c5a2d91f296a47218dc5adbee",
+      "bytes": 601,
+      "semantic_status": "UNREVIEWED",
+      "suggested_role": null,
+      "confidence": null,
+      "duplicate_of": null,
+      "width": 48,
+      "height": 48,
+      "format": "PNG",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_bbox": [
+        1,
+        1,
+        48,
+        48
+      ],
+      "frames": 1,
+      "decode_status": "PASS"
+    },
+    {
+      "id": "A00008",
+      "path": "res://art/spark.png",
+      "sha256": "6efdcbfb625564eb1f7a21e3340ed33b2d8443fc4b911aeca3d657560c1c31c2",
+      "bytes": 445,
+      "semantic_status": "UNREVIEWED",
+      "suggested_role": null,
+      "confidence": null,
+      "duplicate_of": null,
+      "width": 24,
+      "height": 24,
+      "format": "PNG",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_bbox": [
+        1,
+        1,
+        24,
+        24
+      ],
+      "frames": 1,
+      "decode_status": "PASS"
+    },
+    {
+      "id": "A00009",
+      "path": "res://art/valley.png",
+      "sha256": "f4ad82133145a882b7082a5370bed768c4b1f0355f1e18877b214dfb49b0c4ca",
+      "bytes": 24454,
+      "semantic_status": "UNREVIEWED",
+      "suggested_role": null,
+      "confidence": null,
+      "duplicate_of": null,
+      "width": 480,
+      "height": 270,
+      "format": "PNG",
+      "has_alpha_channel": true,
+      "has_transparency": false,
+      "alpha_bbox": [
+        0,
+        0,
+        480,
+        270
+      ],
+      "frames": 1,
+      "decode_status": "PASS"
+    }
+  ],
+  "contact_sheets": [
+    "contact_001.png"
+  ],
+  "note": "Open contact sheets and inspect individual images; semantic labels not inferred from filenames. Undecodable formats require engine/other viewer.",
+  "archives": [],
+  "zip_enabled": false
+}

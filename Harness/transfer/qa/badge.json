@@ -1,0 +1,17 @@
+{
+  "output": "res://badge.tscn",
+  "root": {
+    "type": "Label",
+    "name": "Badge",
+    "properties": {
+      "position": {
+        "type": "Vector2",
+        "value": [
+          20,
+          245
+        ]
+      },
+      "text": "Move with arrow keys"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "scene": "res://demo.tscn",
+  "instance": "res://badge.tscn",
+  "name": "Badge",
+  "parent": "UI",
+  "label": "UI/Title",
+  "text": "Harness  |  Movement and collision"
+}

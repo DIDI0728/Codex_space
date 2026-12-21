@@ -1,0 +1,53 @@
+{
+  "version": "2.0.0-alpha.2",
+  "timestamp": "2026-12-21T08:20:04.052922+00:00",
+  "project": ".\\CodexGame",
+  "capabilities": {
+    "project_read": {
+      "status": "VERIFIED",
+      "evidence": ".\\CodexGame\\project.godot"
+    },
+    "project_write": {
+      "status": "VERIFIED",
+      "evidence": ".\\CodexGame\\.ai_godot\\runs\\1797841203675122400_doctor"
+    },
+    "godot_cli": {
+      "status": "VERIFIED",
+      "version": "4.8.stable.official.6b1d9928d",
+      "binary": ".\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe"
+    },
+    "image_decode": {
+      "status": "VERIFIED",
+      "evidence": "Pillow write/read RGBA probe"
+    },
+    "editor_ui": {
+      "status": "UNVERIFIED",
+      "evidence": "Requires actual task-specific verification"
+    },
+    "native_scene_save": {
+      "status": "UNVERIFIED",
+      "evidence": "Requires actual task-specific verification"
+    },
+    "input_simulation": {
+      "status": "UNVERIFIED",
+      "evidence": "Requires actual task-specific verification"
+    },
+    "render_capture": {
+      "status": "UNVERIFIED",
+      "evidence": "Requires actual task-specific verification"
+    },
+    "visual_semantic_review": {
+      "status": "UNVERIFIED",
+      "evidence": "Requires actual task-specific verification"
+    },
+    "target_export": {
+      "status": "UNVERIFIED",
+      "evidence": "Requires actual task-specific verification"
+    }
+  },
+  "display_hint": {
+    "DISPLAY": null,
+    "WAYLAND_DISPLAY": null
+  },
+  "note": "Display hint is not proof of rendering. No tools installed."
+}

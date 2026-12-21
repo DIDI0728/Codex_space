@@ -1,0 +1,25 @@
+test_bad_zip_blocked (test_harness.HarnessTests.test_bad_zip_blocked) ... ok
+test_demo_generation (test_harness.HarnessTests.test_demo_generation) ... ok
+test_existing_ref (test_harness.HarnessTests.test_existing_ref) ... ok
+test_exit_zero_with_errors_is_fail (test_harness.HarnessTests.test_exit_zero_with_errors_is_fail) ... ok
+test_headless_visual_refused (test_harness.HarnessTests.test_headless_visual_refused) ... ok
+test_missing_engine (test_harness.HarnessTests.test_missing_engine) ... ok
+test_missing_native_report_fails (test_harness.HarnessTests.test_missing_native_report_fails) ... ok
+test_missing_ref_candidate (test_harness.HarnessTests.test_missing_ref_candidate) ... ok
+test_non_divisible_grid (test_harness.HarnessTests.test_non_divisible_grid) ... ok
+test_overwrite_refused (test_harness.HarnessTests.test_overwrite_refused) ... ok
+test_path_escape (test_harness.HarnessTests.test_path_escape) ... ok
+test_plan_requires_review (test_harness.HarnessTests.test_plan_requires_review) ... ok
+test_preview_nearest_enlargement (test_harness.HarnessTests.test_preview_nearest_enlargement) ... ok
+test_save_ack_required (test_harness.HarnessTests.test_save_ack_required) ... ok
+test_scan_duplicates_and_semantics_not_invented (test_harness.HarnessTests.test_scan_duplicates_and_semantics_not_invented) ... ok
+test_scenario_no_assert_refused (test_harness.HarnessTests.test_scenario_no_assert_refused) ... ok
+test_source_change_refused (test_harness.HarnessTests.test_source_change_refused) ... ok
+test_sprite_grid (test_harness.HarnessTests.test_sprite_grid) ... ok
+test_timeout_fails (test_harness.HarnessTests.test_timeout_fails) ... ok
+test_zip_no_extraction_and_animation (test_harness.HarnessTests.test_zip_no_extraction_and_animation) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.074s
+
+OK

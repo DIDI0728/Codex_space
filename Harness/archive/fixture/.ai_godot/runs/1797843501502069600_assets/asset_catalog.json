@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-21T08:58:21.526788+00:00",
+  "directory": "res://assets",
+  "assets": [
+    {
+      "id": "A00001",
+      "path": "res://assets/demo_sheet.png",
+      "sha256": "4a64879b405960f9bc0c8709e0bc6fdeed647c959498a1cb728a934acb7d122b",
+      "bytes": 286,
+      "semantic_status": "UNREVIEWED",
+      "suggested_role": null,
+      "confidence": null,
+      "duplicate_of": null,
+      "width": 256,
+      "height": 32,
+      "format": "PNG",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_bbox": [
+        8,
+        5,
+        248,
+        29
+      ],
+      "frames": 1,
+      "decode_status": "PASS"
+    }
+  ],
+  "contact_sheets": [
+    "contact_001.png"
+  ],
+  "note": "Open contact sheets and inspect individual images; semantic labels not inferred from filenames. Undecodable formats require engine/other viewer.",
+  "archives": [],
+  "zip_enabled": false
+}

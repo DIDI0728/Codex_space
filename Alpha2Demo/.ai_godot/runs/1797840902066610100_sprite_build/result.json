@@ -1,0 +1,35 @@
+{
+  "operation": "sprite_build",
+  "timestamp": "2026-12-21T08:15:02.464180+00:00",
+  "command": [
+    ".\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe",
+    "--path",
+    ".\\Alpha2Demo",
+    "--headless",
+    "--script",
+    "res://tools/ai_godot/native/bridge.gd",
+    "--",
+    ".\\Alpha2Demo\\.ai_godot\\runs\\1797840902066610100_sprite_build\\request.json"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "error_markers": 0,
+  "log": ".\\Alpha2Demo\\.ai_godot\\runs\\1797840902066610100_sprite_build\\engine.log",
+  "status": "PASS",
+  "native_report": {
+    "animations": [
+      {
+        "fps": 10.0,
+        "frames": 8,
+        "loop": true,
+        "name": "walk"
+      }
+    ],
+    "godot_version": "4.8-stable (official)",
+    "note": "Native resource saved/reloaded; not animation quality acceptance.",
+    "operation": "sprite_build",
+    "resource": "res://assets/generated_frames.tres",
+    "status": "PASS",
+    "visual_playback": "NOT RUN"
+  }
+}

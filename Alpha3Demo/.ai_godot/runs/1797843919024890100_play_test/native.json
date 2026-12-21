@@ -1,0 +1,806 @@
+{
+	"assertions_executed": 11,
+	"godot_version": "4.8-stable (official)",
+	"note": "Isolated scene test; not equivalent to production entry, target device or human playtest. Unexecuted steps after failure are not passed.",
+	"operation": "play_test",
+	"scene": "res://game/main.tscn",
+	"status": "PASS",
+	"steps": [
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": false,
+			"expected": false,
+			"node": "HUD/Pause",
+			"op": "eq",
+			"property": "visible",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"node": "Fox/Sprite",
+			"samples": [
+				{
+					"animation": "run",
+					"draw": 7,
+					"file": "stride_000.png",
+					"frame": 0,
+					"paused": false,
+					"physics": 8,
+					"position": [
+						38.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 8,
+					"file": "stride_001.png",
+					"frame": 0,
+					"paused": false,
+					"physics": 9,
+					"position": [
+						41.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 9,
+					"file": "stride_002.png",
+					"frame": 0,
+					"paused": false,
+					"physics": 10,
+					"position": [
+						43.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 10,
+					"file": "stride_003.png",
+					"frame": 0,
+					"paused": false,
+					"physics": 11,
+					"position": [
+						46.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 11,
+					"file": "stride_004.png",
+					"frame": 1,
+					"paused": false,
+					"physics": 12,
+					"position": [
+						48.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 12,
+					"file": "stride_005.png",
+					"frame": 1,
+					"paused": false,
+					"physics": 13,
+					"position": [
+						51.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 13,
+					"file": "stride_006.png",
+					"frame": 1,
+					"paused": false,
+					"physics": 14,
+					"position": [
+						53.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 14,
+					"file": "stride_007.png",
+					"frame": 1,
+					"paused": false,
+					"physics": 15,
+					"position": [
+						56.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 15,
+					"file": "stride_008.png",
+					"frame": 1,
+					"paused": false,
+					"physics": 16,
+					"position": [
+						58.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 16,
+					"file": "stride_009.png",
+					"frame": 2,
+					"paused": false,
+					"physics": 17,
+					"position": [
+						61.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 17,
+					"file": "stride_010.png",
+					"frame": 2,
+					"paused": false,
+					"physics": 18,
+					"position": [
+						63.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 18,
+					"file": "stride_011.png",
+					"frame": 2,
+					"paused": false,
+					"physics": 19,
+					"position": [
+						66.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 19,
+					"file": "stride_012.png",
+					"frame": 2,
+					"paused": false,
+					"physics": 20,
+					"position": [
+						68.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 20,
+					"file": "stride_013.png",
+					"frame": 2,
+					"paused": false,
+					"physics": 21,
+					"position": [
+						71.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 21,
+					"file": "stride_014.png",
+					"frame": 3,
+					"paused": false,
+					"physics": 22,
+					"position": [
+						73.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 22,
+					"file": "stride_015.png",
+					"frame": 3,
+					"paused": false,
+					"physics": 23,
+					"position": [
+						76.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 23,
+					"file": "stride_016.png",
+					"frame": 3,
+					"paused": false,
+					"physics": 24,
+					"position": [
+						78.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 24,
+					"file": "stride_017.png",
+					"frame": 3,
+					"paused": false,
+					"physics": 25,
+					"position": [
+						81.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 25,
+					"file": "stride_018.png",
+					"frame": 3,
+					"paused": false,
+					"physics": 26,
+					"position": [
+						83.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 26,
+					"file": "stride_019.png",
+					"frame": 4,
+					"paused": false,
+					"physics": 27,
+					"position": [
+						86.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 27,
+					"file": "stride_020.png",
+					"frame": 4,
+					"paused": false,
+					"physics": 28,
+					"position": [
+						88.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 28,
+					"file": "stride_021.png",
+					"frame": 4,
+					"paused": false,
+					"physics": 29,
+					"position": [
+						91.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 29,
+					"file": "stride_022.png",
+					"frame": 4,
+					"paused": false,
+					"physics": 30,
+					"position": [
+						93.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 30,
+					"file": "stride_023.png",
+					"frame": 4,
+					"paused": false,
+					"physics": 31,
+					"position": [
+						96.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 31,
+					"file": "stride_024.png",
+					"frame": 5,
+					"paused": false,
+					"physics": 32,
+					"position": [
+						98.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 32,
+					"file": "stride_025.png",
+					"frame": 5,
+					"paused": false,
+					"physics": 33,
+					"position": [
+						101.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 33,
+					"file": "stride_026.png",
+					"frame": 5,
+					"paused": false,
+					"physics": 34,
+					"position": [
+						103.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 34,
+					"file": "stride_027.png",
+					"frame": 5,
+					"paused": false,
+					"physics": 35,
+					"position": [
+						106.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 35,
+					"file": "stride_028.png",
+					"frame": 5,
+					"paused": false,
+					"physics": 36,
+					"position": [
+						108.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 36,
+					"file": "stride_029.png",
+					"frame": 0,
+					"paused": false,
+					"physics": 37,
+					"position": [
+						111.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 37,
+					"file": "stride_030.png",
+					"frame": 0,
+					"paused": false,
+					"physics": 38,
+					"position": [
+						113.5,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "run",
+					"draw": 38,
+					"file": "stride_031.png",
+					"frame": 0,
+					"paused": false,
+					"physics": 39,
+					"position": [
+						116.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				}
+			],
+			"status": "PASS",
+			"type": "trace",
+			"visual_review": "NOT RUN"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"actual": 1,
+			"expected": 1.0,
+			"node": ".",
+			"op": "eq",
+			"property": "collected",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": true,
+			"expected": true,
+			"node": "HUD/Pause",
+			"op": "eq",
+			"property": "visible",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"file": ".\\Alpha3Demo\\.ai_godot\\runs\\1797843919024890100_play_test/paused.png",
+			"status": "PASS",
+			"type": "screenshot",
+			"visual_review": "NOT RUN"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"node": "Fox/Sprite",
+			"samples": [
+				{
+					"animation": "idle",
+					"draw": 48,
+					"file": "frozen_000.png",
+					"frame": 0,
+					"paused": true,
+					"physics": 49,
+					"position": [
+						116.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "idle",
+					"draw": 49,
+					"file": "frozen_001.png",
+					"frame": 0,
+					"paused": true,
+					"physics": 50,
+					"position": [
+						116.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "idle",
+					"draw": 50,
+					"file": "frozen_002.png",
+					"frame": 0,
+					"paused": true,
+					"physics": 51,
+					"position": [
+						116.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				},
+				{
+					"animation": "idle",
+					"draw": 51,
+					"file": "frozen_003.png",
+					"frame": 0,
+					"paused": true,
+					"physics": 52,
+					"position": [
+						116.0,
+						197.925277709961
+					],
+					"size": [
+						1440,
+						810
+					]
+				}
+			],
+			"status": "PASS",
+			"type": "trace",
+			"visual_review": "NOT RUN"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"actual": 1,
+			"expected": 1.0,
+			"node": ".",
+			"op": "eq",
+			"property": "collected",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"actual": true,
+			"expected": true,
+			"node": "HUD/Pause",
+			"op": "eq",
+			"property": "visible",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"actual": 116.0,
+			"expected": 100.0,
+			"node": "Fox",
+			"op": "gt",
+			"property": "position",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"status": "PASS",
+			"type": "click"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": false,
+			"expected": false,
+			"node": "HUD/Pause",
+			"op": "eq",
+			"property": "visible",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": true,
+			"expected": true,
+			"node": "HUD/Pause",
+			"op": "eq",
+			"property": "visible",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": false,
+			"expected": false,
+			"node": "HUD/Pause",
+			"op": "eq",
+			"property": "visible",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "key"
+		},
+		{
+			"status": "PASS",
+			"type": "wait"
+		},
+		{
+			"actual": 36.0,
+			"expected": 36.0,
+			"node": "Fox",
+			"op": "approx",
+			"property": "position",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"actual": 0,
+			"expected": 0.0,
+			"node": ".",
+			"op": "eq",
+			"property": "collected",
+			"status": "PASS",
+			"type": "assert"
+		},
+		{
+			"file": ".\\Alpha3Demo\\.ai_godot\\runs\\1797843919024890100_play_test/reset.png",
+			"status": "PASS",
+			"type": "screenshot",
+			"visual_review": "NOT RUN"
+		}
+	],
+	"visual_review": "NOT RUN"
+}

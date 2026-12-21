@@ -1,0 +1,10 @@
+{
+  "scene": "res://demo.tscn",
+  "instance": "res://badge.tscn",
+  "name": "Badge",
+  "parent": "UI",
+  "label": "UI/Title",
+  "text": "Harness  |  Movement and collision",
+  "before": "8079db70ab8c70178044227dd68623fd0923ebeefe76dff141323ade140415f4",
+  "source": "fffebc33f09eabd2565f55e8914034e1fbf50c14fc85d76cb370a245fef523c9"
+}

@@ -1,0 +1,16 @@
+{
+  "operation": "import",
+  "timestamp": "2026-12-21T08:14:31.773329+00:00",
+  "command": [
+    ".\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe",
+    "--headless",
+    "--path",
+    ".\\Alpha2Demo",
+    "--import"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "error_markers": 11,
+  "log": ".\\Alpha2Demo\\.ai_godot\\runs\\1797840864423842900_import\\engine.log",
+  "status": "FAIL"
+}

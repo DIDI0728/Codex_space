@@ -1,0 +1,138 @@
+[
+  {
+    "index": 0,
+    "region": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      8,
+      5,
+      24,
+      29
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "03328bc027a3941acfb32185911dc1c426b4a236e20bff24845b0371c2527dd5"
+  },
+  {
+    "index": 1,
+    "region": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      8,
+      5,
+      24,
+      29
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "08a4c29fa9184981b9ad2ca85a9ac45b6a916a0b3d70fce04e99e5cea7191ddf"
+  },
+  {
+    "index": 2,
+    "region": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      8,
+      5,
+      24,
+      29
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "f0f60705a4bd7ac128ea77a2fe86ca713c35f70d80b5dad826481df39c777672"
+  },
+  {
+    "index": 3,
+    "region": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      8,
+      5,
+      24,
+      29
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "08a4c29fa9184981b9ad2ca85a9ac45b6a916a0b3d70fce04e99e5cea7191ddf"
+  },
+  {
+    "index": 4,
+    "region": [
+      128,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      8,
+      5,
+      24,
+      29
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "03328bc027a3941acfb32185911dc1c426b4a236e20bff24845b0371c2527dd5"
+  },
+  {
+    "index": 5,
+    "region": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      8,
+      5,
+      24,
+      29
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "78164e2c2b80e5a855e1859189eae993b98cf7fee2d1bb5f0fa0986f8c36f294"
+  },
+  {
+    "index": 6,
+    "region": [
+      192,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      8,
+      5,
+      24,
+      29
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "8f225fa84d2f356915e91f2848c7c3a370240e328ff5946a99f6919ccee2c7dc"
+  },
+  {
+    "index": 7,
+    "region": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "alpha_bbox": [
+      8,
+      5,
+      24,
+      29
+    ],
+    "fully_transparent": false,
+    "pixel_hash": "78164e2c2b80e5a855e1859189eae993b98cf7fee2d1bb5f0fa0986f8c36f294"
+  }
+]
